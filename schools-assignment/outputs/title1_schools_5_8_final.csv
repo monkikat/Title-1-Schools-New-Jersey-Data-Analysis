@@ -1,0 +1,1385 @@
+county_code,county_name,district_code,district_name,lea_id,title1_district_name,title1_allocation,school_code,school_name,school_nces_id,fifth_grade,sixth_grade,seventh_grade,eighth_grade,students_5_8
+01,Atlantic,0010,Absecon Public Schools District,3400660,ABSECON CITY,90622,050,Emma C Attales,00004,88,84,116,104,392
+01,Atlantic,0010,Absecon Public Schools District,3400660,ABSECON CITY,90622,060,H Ashton Marsh,00006,2,0,0,0,2
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,010,Atlantic City High School,00010,0,0,0,0,0
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,300,Brighton Avenue School,,34,0,0,0,34
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,050,Chelsea Heights School,00016,32,33,40,30,135
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,140,Dr Martin Luther King Jr School Complex,00032,58,51,55,45,209
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,070,New York Avenue School,00020,57,51,68,52,228
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,100,Pennsylvania Ave School,00026,45,39,62,43,189
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,120,Richmond Avenue School,00028,73,61,73,72,279
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,030,Sovereign Avenue School,00012,56,70,97,75,298
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,060,Texas Avenue School,00018,59,64,60,69,252
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,080,Uptown School Complex,00022,47,50,61,52,210
+01,Atlantic,0110,Atlantic City School District,3400960,ATLANTIC CITY,2638399,130,Venice Park School,00030,0,0,0,0,0
+01,Atlantic,0570,Brigantine Public School District,3402340,BRIGANTINE CITY,275756,300,Brigantine Community School,03479,34,37,40,41,152
+01,Atlantic,0590,Buena Regional School District,3402400,BUENA REGIONAL,407210,025,Buena Regional High School,00044,0,0,0,0,0
+01,Atlantic,0590,Buena Regional School District,3402400,BUENA REGIONAL,407210,030,Buena Regional Middle School,00046,0,121,111,113,345
+01,Atlantic,0590,Buena Regional School District,3402400,BUENA REGIONAL,407210,045,Collings Lakes Elementary School,00048,0,0,0,0,0
+01,Atlantic,0590,Buena Regional School District,3402400,BUENA REGIONAL,407210,300,Dr. J.P. Cleary Elementary School,,116,0,0,0,116
+01,Atlantic,0590,Buena Regional School District,3402400,BUENA REGIONAL,407210,055,John C. Milanesi Elementary School,00052,0,0,0,0,0
+01,Atlantic,1300,Egg Harbor City School District,3404530,EGG HARBOR CITY,107427,020,Charles L. Spragg School,00074,0,0,0,0,0
+01,Atlantic,1300,Egg Harbor City School District,3404530,EGG HARBOR CITY,107427,030,Egg Harbor City Community School,00076,53,42,62,60,217
+01,Atlantic,1310,Egg Harbor Township School District,3404560,EGG HARBOR TOWNSHIP,456597,038,Alder Avenue Middle School,02953,0,298,333,288,919
+01,Atlantic,1310,Egg Harbor Township School District,3404560,EGG HARBOR TOWNSHIP,456597,300,Bargaintown Preschool,06135,0,0,0,0,0
+01,Atlantic,1310,Egg Harbor Township School District,3404560,EGG HARBOR TOWNSHIP,456597,033,Clayton J. Davenport Elementary School,00086,0,0,0,0,0
+01,Atlantic,1310,Egg Harbor Township School District,3404560,EGG HARBOR TOWNSHIP,456597,045,Dr. Joyanne D. Miller Elementary School,00698,498,0,0,0,498
+01,Atlantic,1310,Egg Harbor Township School District,3404560,EGG HARBOR TOWNSHIP,456597,005,Egg Harbor Township High School,05961,0,0,0,0,0
+01,Atlantic,1310,Egg Harbor Township School District,3404560,EGG HARBOR TOWNSHIP,456597,039,Fernwood Avenue Middle School,02955,0,266,262,283,811
+01,Atlantic,1310,Egg Harbor Township School District,3404560,EGG HARBOR TOWNSHIP,456597,035,Swift-Slaybaugh Complex,00051,0,0,0,0,0
+01,Atlantic,1410,Estell Manor School District,3404860,ESTELL MANOR CITY,20913,050,Estell Manor Elementary School,00102,21,20,22,18,81
+01,Atlantic,1540,Folsom Borough School District,3405280,FOLSOM BOROUGH,40083,050,Folsom Elementary School,00104,42,41,47,41,171
+01,Atlantic,1690,Galloway Township Public School District,3405730,GALLOWAY TOWNSHIP,310207,015,Arthur Rann Elementary School,00108,98,96,0,0,194
+01,Atlantic,1690,Galloway Township Public School District,3405730,GALLOWAY TOWNSHIP,310207,016,Galloway Township Middle School,00383,0,2,319,386,707
+01,Atlantic,1690,Galloway Township Public School District,3405730,GALLOWAY TOWNSHIP,310207,040,Pomona Preschool,,0,0,0,0,0
+01,Atlantic,1690,Galloway Township Public School District,3405730,GALLOWAY TOWNSHIP,310207,045,Reeds Road Elementary School,06028,66,56,0,0,122
+01,Atlantic,1690,Galloway Township Public School District,3405730,GALLOWAY TOWNSHIP,310207,046,Roland Rogers Elementary School,06088,87,84,0,0,171
+01,Atlantic,1690,Galloway Township Public School District,3405730,GALLOWAY TOWNSHIP,310207,048,Smithville Elementary School,06089,80,87,0,0,167
+01,Atlantic,1790,Greater Egg Harbor Regional High School District,3406060,GREATER EGG HARBOR REG,282323,040,Absegami High School,00122,0,0,0,0,0
+01,Atlantic,1790,Greater Egg Harbor Regional High School District,3406060,GREATER EGG HARBOR REG,282323,060,Cedar Creek High School,03115,0,0,0,0,0
+01,Atlantic,1790,Greater Egg Harbor Regional High School District,3406060,GREATER EGG HARBOR REG,282323,050,Oakcrest High School,00124,0,0,0,0,0
+01,Atlantic,1940,Hamilton Township School District,3406510,HAMILTON TOWNSHIP,287551,055,George L. Hess Educational Complex,00015,274,0,0,0,274
+01,Atlantic,1940,Hamilton Township School District,3406510,HAMILTON TOWNSHIP,287551,060,Joseph C Shaner Memorial Elementary School,00130,0,0,0,0,0
+01,Atlantic,1940,Hamilton Township School District,3406510,HAMILTON TOWNSHIP,287551,120,William Davies Middle School,06029,0,297,294,315,906
+01,Atlantic,1960,Hammonton School District,3406570,HAMMONTON TOWN,243983,030,Hammonton Early Childhood Educational Center,00699,0,0,0,0,0
+01,Atlantic,1960,Hammonton School District,3406570,HAMMONTON TOWN,243983,050,Hammonton High School,00136,0,0,0,0,0
+01,Atlantic,1960,Hammonton School District,3406570,HAMMONTON TOWN,243983,060,Hammonton Middle School,00140,0,159,327,309,795
+01,Atlantic,1960,Hammonton School District,3406570,HAMMONTON TOWN,243983,055,Warren E. Sooy Jr. Elementary School,00138,187,1,0,1,189
+01,Atlantic,2910,Mainland Regional High School,3409360,MAINLAND REGIONAL,94979,050,Mainland Regional High School,00158,0,0,0,0,0
+01,Atlantic,3020,Margate City School District,3409690,MARGATE CITY,67095,010,Eugene A. Tighe Middle School,00162,37,31,46,26,140
+01,Atlantic,3020,Margate City School District,3409690,MARGATE CITY,67095,025,William H. Ross Iii School,00393,0,0,0,0,0
+01,Atlantic,3480,Mullica Township School District,3411070,MULLICA TOWNSHIP,96722,025,Mullica Township Middle School,00174,71,55,56,80,262
+01,Atlantic,3480,Mullica Township School District,3411070,MULLICA TOWNSHIP,96722,020,Mullica Township Primary School,00172,0,0,0,0,0
+01,Atlantic,3720,Northfield City School District,3411790,NORTHFIELD CITY,72324,057,Northfield Community Elementary School,00217,0,0,0,0,0
+01,Atlantic,3720,Northfield City School District,3411790,NORTHFIELD CITY,72324,056,Northfield Community Middle School,00215,102,87,99,109,397
+01,Atlantic,4180,Pleasantville Public School District,3413200,PLEASANTVILLE CITY,856357,080,Leeds Avenue Elementary School,00198,64,0,0,0,64
+01,Atlantic,4180,Pleasantville Public School District,3413200,PLEASANTVILLE CITY,856357,085,North Main Street Elementary School,00200,40,0,0,0,40
+01,Atlantic,4180,Pleasantville Public School District,3413200,PLEASANTVILLE CITY,856357,050,Pleasantville High School,00192,0,0,0,0,0
+01,Atlantic,4180,Pleasantville Public School District,3413200,PLEASANTVILLE CITY,856357,055,Pleasantville Middle School,00219,0,267,265,315,847
+01,Atlantic,4180,Pleasantville Public School District,3413200,PLEASANTVILLE CITY,856357,095,South Main Street Elementary School,00202,76,0,0,0,76
+01,Atlantic,4180,Pleasantville Public School District,3413200,PLEASANTVILLE CITY,856357,060,Washington Avenue Elementary School,00194,74,0,0,0,74
+01,Atlantic,4800,Somers Point School District,3415030,SOMERS POINT CITY,147261,050,Dawes Avenue Elementary School,00208,0,0,0,0,0
+01,Atlantic,4800,Somers Point School District,3415030,SOMERS POINT CITY,147261,055,Jordan Road Elementary School,00210,64,60,88,62,274
+01,Atlantic,5350,Ventnor City School District,3416680,VENTNOR CITY,221327,045,Ventnor Elementary School,00407,0,0,0,0,0
+01,Atlantic,5350,Ventnor City School District,3416680,VENTNOR CITY,221327,040,Ventnor Middle School,00216,48,40,45,43,176
+01,Atlantic,5760,Weymouth Township School District,3417850,WEYMOUTH TOWNSHIP,33112,020,Weymouth Township Elementary School,00220,15,22,12,17,66
+03,Bergen,0080,Alpine Public School District,3400870,ALPINE BOROUGH,23527,010,Alpine Elementary School,00228,13,17,23,19,72
+03,Bergen,0300,Bergenfield Borough School District,3401500,BERGENFIELD BOROUGH,257054,020,Bergenfield High School,00268,0,0,0,0,0
+03,Bergen,0300,Bergenfield Borough School District,3401500,BERGENFIELD BOROUGH,257054,040,Franklin Elementary School,00270,53,0,0,0,53
+03,Bergen,0300,Bergenfield Borough School District,3401500,BERGENFIELD BOROUGH,257054,050,Hoover Elementary School,00272,42,0,0,0,42
+03,Bergen,0300,Bergenfield Borough School District,3401500,BERGENFIELD BOROUGH,257054,060,Jefferson Elementary School,00274,61,0,0,0,61
+03,Bergen,0300,Bergenfield Borough School District,3401500,BERGENFIELD BOROUGH,257054,070,Lincoln Elementary School,00276,75,1,0,0,76
+03,Bergen,0300,Bergenfield Borough School District,3401500,BERGENFIELD BOROUGH,257054,075,Roy W. Brown Middle School,00278,1,250,250,261,762
+03,Bergen,0300,Bergenfield Borough School District,3401500,BERGENFIELD BOROUGH,257054,080,Washington Elementary School,00280,46,0,0,0,46
+03,Bergen,0440,Bogota Public School District,3401920,BOGOTA BOROUGH,98465,020,Bogota Jr./Sr. High School,00284,0,0,0,108,108
+03,Bergen,0440,Bogota Public School District,3401920,BOGOTA BOROUGH,98465,300,Bogota Middle School,03525,0,76,90,0,166
+03,Bergen,0440,Bogota Public School District,3401920,BOGOTA BOROUGH,98465,030,E. Roy Bixby,00286,48,0,0,0,48
+03,Bergen,0440,Bogota Public School District,3401920,BOGOTA BOROUGH,98465,050,Lillian M. Steen,00290,56,0,0,0,56
+03,Bergen,0740,Carlstadt Public School District,3402790,CARLSTADT BOROUGH,40083,050,Carlstadt Public School,00813,60,41,48,47,196
+03,Bergen,0745,Carlstadt-East Rutherford Regional High School District,3402800,CARLSTADT-EAST RUTHERFORD,40954,050,Henry P. Becton Regional High School,00300,0,0,0,0,0
+03,Bergen,0890,Cliffside Park School District,3403270,CLIFFSIDE PARK BOROUGH,287551,030,Cliffside Park High School,00304,0,0,0,0,0
+03,Bergen,0890,Cliffside Park School District,3403270,CLIFFSIDE PARK BOROUGH,287551,050,School #3,00306,0,0,0,0,0
+03,Bergen,0890,Cliffside Park School District,3403270,CLIFFSIDE PARK BOROUGH,287551,060,School #4,00308,79,0,0,0,79
+03,Bergen,0890,Cliffside Park School District,3403270,CLIFFSIDE PARK BOROUGH,287551,070,School #5,00310,0,0,0,0,0
+03,Bergen,0890,Cliffside Park School District,3403270,CLIFFSIDE PARK BOROUGH,287551,080,School #6/Middle School,00312,110,186,199,184,679
+03,Bergen,1230,East Rutherford School District,3404290,EAST RUTHERFORD BOROUGH,67967,040,Alfred S. Faust Middle School,00352,0,81,72,87,240
+03,Bergen,1230,East Rutherford School District,3404290,EAST RUTHERFORD BOROUGH,67967,300,Lincoln School,06136,79,0,0,0,79
+03,Bergen,1230,East Rutherford School District,3404290,EAST RUTHERFORD BOROUGH,67967,080,Mckenzie School,00474,0,0,0,0,0
+03,Bergen,1270,Edgewater School District,3404440,EDGEWATER BOROUGH,74169,050,Eleanor Van Gelder,00362,112,76,0,0,188
+03,Bergen,1270,Edgewater School District,3404440,EDGEWATER BOROUGH,74169,300,George Washington School,,0,0,0,0,0
+03,Bergen,1345,Elmwood Park School District,3404660,ELMWOOD PARK,187344,070,Gantner Avenue School,00372,57,0,0,0,57
+03,Bergen,1345,Elmwood Park School District,3404660,ELMWOOD PARK,187344,080,Gilbert Avenue School,00374,69,0,0,0,69
+03,Bergen,1345,Elmwood Park School District,3404660,ELMWOOD PARK,187344,060,Memorial Middle School,00075,0,192,197,180,569
+03,Bergen,1345,Elmwood Park School District,3404660,ELMWOOD PARK,187344,050,Memorial Senior High School,00368,0,0,0,0,0
+03,Bergen,1345,Elmwood Park School District,3404660,ELMWOOD PARK,187344,090,Sixteenth Avenue School,00376,66,0,0,0,66
+03,Bergen,1370,Englewood Public School District,3404740,ENGLEWOOD CITY,359875,070,Donald A. Quarles Early Childhood Center,00392,0,0,0,0,0
+03,Bergen,1370,Englewood Public School District,3404740,ENGLEWOOD CITY,359875,086,Dr. John Grieco Elementary School,03063,0,0,0,0,0
+03,Bergen,1370,Englewood Public School District,3404740,ENGLEWOOD CITY,359875,060,Dr. Leroy Mccloud Elementary School,00390,168,154,0,0,322
+03,Bergen,1370,Englewood Public School District,3404740,ENGLEWOOD CITY,359875,040,Dwight Morrow High School/Academies@Englewood,00388,0,0,1,0,1
+03,Bergen,1370,Englewood Public School District,3404740,ENGLEWOOD CITY,359875,076,Janis E. Dismus Middle School,00394,0,0,161,181,342
+03,Bergen,1470,Fairview Public School District,3405070,FAIRVIEW BOROUGH,262282,060,Lincoln School,00436,144,177,151,152,624
+03,Bergen,1470,Fairview Public School District,3405070,FAIRVIEW BOROUGH,262282,065,Lincoln School Annex,00256,0,0,0,0,0
+03,Bergen,1470,Fairview Public School District,3405070,FAIRVIEW BOROUGH,262282,080,Number Three School,00438,0,0,0,0,0
+03,Bergen,1550,Fort Lee School District,3405310,FORT LEE BOROUGH,373817,050,Fort Lee High School,00442,0,0,0,0,0
+03,Bergen,1550,Fort Lee School District,3405310,FORT LEE BOROUGH,373817,100,Lewis F. Cole Middle School,00452,332,318,291,286,1227
+03,Bergen,1550,Fort Lee School District,3405310,FORT LEE BOROUGH,373817,060,School No. 1,00444,0,0,0,0,0
+03,Bergen,1550,Fort Lee School District,3405310,FORT LEE BOROUGH,373817,070,School No. 2,00446,0,0,0,0,0
+03,Bergen,1550,Fort Lee School District,3405310,FORT LEE BOROUGH,373817,080,School No. 3,00448,0,0,0,0,0
+03,Bergen,1550,Fort Lee School District,3405310,FORT LEE BOROUGH,373817,090,School No. 4,00450,0,0,0,0,0
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,080,Abraham Lincoln School #6,00472,53,0,0,0,53
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,060,Christopher Columbus School #8,00468,56,0,0,0,56
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,040,Garfield Early Childhood Learning Center,06110,0,0,0,0,0
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,050,Garfield High School,00466,0,0,0,0,0
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,070,Garfield Middle School,00470,0,324,330,317,971
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,302,Garfield Public Preschool 3 At Headstart,,0,0,0,0,0
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,086,Garfield Public Preschool Annex,,0,0,0,0,0
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,205,James Madison School #10,00387,45,0,1,0,46
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,100,Roosevelt School #7,00476,34,0,0,0,34
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,300,Thomas Jefferson School #9,,62,0,0,0,62
+03,Bergen,1700,Garfield Public School District,3405760,GARFIELD CITY,579460,120,Washington Irving School #4,00478,53,0,0,0,53
+03,Bergen,1860,Hackensack School District,3406270,HACKENSACK CITY,709294,100,Fairmount,00500,0,0,0,0,0
+03,Bergen,1860,Hackensack School District,3406270,HACKENSACK CITY,709294,110,Fanny Meyer Hillers,00502,0,0,0,0,0
+03,Bergen,1860,Hackensack School District,3406270,HACKENSACK CITY,709294,050,Hackensack High School,00496,0,0,0,0,0
+03,Bergen,1860,Hackensack School District,3406270,HACKENSACK CITY,709294,300,Hackensack Middle School,,349,369,337,344,1399
+03,Bergen,1860,Hackensack School District,3406270,HACKENSACK CITY,709294,120,Jackson Avenue,00504,0,0,0,0,0
+03,Bergen,1860,Hackensack School District,3406270,HACKENSACK CITY,709294,090,Nellie K. Parker,00498,0,0,0,0,0
+03,Bergen,2050,Harrington Park School District,3406840,HARRINGTON PARK BOROUGH,34855,050,Harrington Park School,00508,67,74,70,65,276
+03,Bergen,2620,Leonia Public School District,3408520,LEONIA BOROUGH,95850,060,Anna C. Scott Elementary School,00538,0,0,0,0,0
+03,Bergen,2620,Leonia Public School District,3408520,LEONIA BOROUGH,95850,050,Leonia High School,00534,0,0,0,0,0
+03,Bergen,2620,Leonia Public School District,3408520,LEONIA BOROUGH,95850,055,Leonia Middle School,00536,113,130,212,206,661
+03,Bergen,2710,Little Ferry Public School District,3408760,LITTLE FERRY BOROUGH,136805,030,Memorial Middle  School,00542,97,79,104,73,353
+03,Bergen,2710,Little Ferry Public School District,3408760,LITTLE FERRY BOROUGH,136805,050,Washington Elementary School,00544,0,0,0,0,0
+03,Bergen,2740,Lodi School District,3408850,LODI BOROUGH,334605,060,Columbus School,00060,51,0,0,0,51
+03,Bergen,2740,Lodi School District,3408850,LODI BOROUGH,334605,065,Hilltop School,00065,45,0,0,0,45
+03,Bergen,2740,Lodi School District,3408850,LODI BOROUGH,334605,050,Lodi High School,00050,0,0,0,0,0
+03,Bergen,2740,Lodi School District,3408850,LODI BOROUGH,334605,080,Roosevelt School,00080,25,0,0,0,25
+03,Bergen,2740,Lodi School District,3408850,LODI BOROUGH,334605,067,Thomas Jefferson Middle School,00067,0,228,233,225,686
+03,Bergen,2740,Lodi School District,3408850,LODI BOROUGH,334605,090,Washington School,00090,44,0,0,0,44
+03,Bergen,2740,Lodi School District,3408850,LODI BOROUGH,334605,100,Wilson School,00100,57,0,0,0,57
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,060,Columbus School,00570,0,0,0,0,0
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,301,Community,,0,0,0,0,0
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,070,Franklin School,00572,0,0,0,0,0
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,080,Jefferson School,00574,94,0,0,0,94
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,050,Lyndhurst High School,00568,0,0,0,0,0
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,302,Lyndhurst Middle School,03491,0,204,201,205,610
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,300,Memorial School,,0,0,0,0,0
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,110,Roosevelt School,00580,98,0,0,0,98
+03,Bergen,2860,Lyndhurst Public School District,3409210,LYNDHURST TOWNSHIP,143776,120,Washington School,00582,0,0,0,0,0
+03,Bergen,3350,Moonachie School District,3410680,MOONACHIE BOROUGH,27869,060,Robert L. Craig School,00620,39,31,50,36,156
+03,Bergen,3600,North Arlington School District,3411430,NORTH ARLINGTON BOROUGH,98465,070,Franklin D Roosevelt Elementary School,00640,19,0,0,0,19
+03,Bergen,3600,North Arlington School District,3411430,NORTH ARLINGTON BOROUGH,98465,080,George Washington Elementary School,00642,44,0,0,0,44
+03,Bergen,3600,North Arlington School District,3411430,NORTH ARLINGTON BOROUGH,98465,050,North Arlington High School,00636,0,0,0,0,0
+03,Bergen,3600,North Arlington School District,3411430,NORTH ARLINGTON BOROUGH,98465,300,Susan B. Anthony Elementary School,03492,47,0,0,0,47
+03,Bergen,3600,North Arlington School District,3411430,NORTH ARLINGTON BOROUGH,98465,060,Thomas Jefferson Elementary School,00638,28,0,0,0,28
+03,Bergen,3600,North Arlington School District,3411430,NORTH ARLINGTON BOROUGH,98465,090,Veterans Middle School,00644,0,144,128,154,426
+03,Bergen,3730,Northvale Public School District,3411820,NORTHVALE BOROUGH,25270,050,Northvale Public School,00656,71,60,64,66,261
+03,Bergen,3740,Norwood Public School District,3411850,NORWOOD BOROUGH,48797,020,Norwood Public School,00660,49,76,70,75,270
+03,Bergen,3910,Palisades Park School District,3412360,PALISADES PARK,217842,080,Charles R Smith Early Chilhood Center,00789,0,0,0,0,0
+03,Bergen,3910,Palisades Park School District,3412360,PALISADES PARK,217842,070,Lindbergh Elementary School,00684,115,139,0,0,254
+03,Bergen,3910,Palisades Park School District,3412360,PALISADES PARK,217842,050,Palisades Park Jr-Sr High School,00682,0,0,115,127,242
+03,Bergen,4380,Ridgefield Park Public School District,3413800,RIDGEFIELD PARK TOWNSHIP,148133,060,Grant Elementary School,00756,35,21,0,0,56
+03,Bergen,4380,Ridgefield Park Public School District,3413800,RIDGEFIELD PARK TOWNSHIP,148133,070,Lincoln Elementary School,00257,44,57,0,0,101
+03,Bergen,4380,Ridgefield Park Public School District,3413800,RIDGEFIELD PARK TOWNSHIP,148133,050,Ridgefield Park Jr Sr High School,00754,0,0,147,126,273
+03,Bergen,4380,Ridgefield Park Public School District,3413800,RIDGEFIELD PARK TOWNSHIP,148133,080,Roosevelt  Elementary School,00760,45,56,0,0,101
+03,Bergen,4370,Ridgefield School District,3413770,RIDGEFIELD BOROUGH,135062,065,Bergen Boulevard School,06057,0,0,1,0,1
+03,Bergen,4370,Ridgefield School District,3413770,RIDGEFIELD BOROUGH,135062,050,Ridgefield Memorial High School,00742,0,0,0,0,0
+03,Bergen,4370,Ridgefield School District,3413770,RIDGEFIELD BOROUGH,135062,090,Shaler Academy,00078,0,0,0,0,0
+03,Bergen,4370,Ridgefield School District,3413770,RIDGEFIELD BOROUGH,135062,100,Slocum Skewes School,00750,83,102,131,126,442
+03,Bergen,4610,Saddle Brook School District,3414490,SADDLE BROOK TOWNSHIP,85394,080,Franklin School,00826,47,50,0,0,97
+03,Bergen,4610,Saddle Brook School District,3414490,SADDLE BROOK TOWNSHIP,85394,085,Helen I. Smith School,00828,50,47,0,0,97
+03,Bergen,4610,Saddle Brook School District,3414490,SADDLE BROOK TOWNSHIP,85394,050,Saddle Brook Middle/High School,00824,0,0,147,140,287
+03,Bergen,4610,Saddle Brook School District,3414490,SADDLE BROOK TOWNSHIP,85394,090,Salome H. Long Memorial School,00830,39,50,0,0,89
+03,Bergen,4610,Saddle Brook School District,3414490,SADDLE BROOK TOWNSHIP,85394,100,Washington School,00119,0,0,0,0,0
+03,Bergen,4870,South Hackensack School District,3415240,SOUTH HACKENSACK TOWNSHIP,22656,050,Memorial School,00836,26,17,25,27,95
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,060,Benjamin Franklin Middle School,00842,105,110,128,120,463
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,130,James Russell Lowell Elementary School,00856,0,0,0,0,0
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,150,John Greenleaf Whittier Elementary School,00860,0,0,0,0,0
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,110,Nathaniel Hawthorne Elementary School,00852,0,0,0,0,0
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,050,Teaneck High School,00840,0,0,0,0,0
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,300,Theodora Smiley Lacey Elementary School,03493,0,0,0,0,0
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,070,Thomas Jefferson Middle School,00844,113,126,133,138,510
+03,Bergen,5150,Teaneck School District,3416080,TEANECK TOWNSHIP,343319,080,William Cullen Bryant School,00846,0,0,0,0,0
+03,Bergen,5430,Wallington Boro School District,3416920,WALLINGTON BOROUGH,125477,055,Frank W. Gavlak Elementary School,00900,85,84,0,0,169
+03,Bergen,5430,Wallington Boro School District,3416920,WALLINGTON BOROUGH,125477,060,Jefferson (Annex) Elementary School,00902,0,0,0,0,0
+03,Bergen,5430,Wallington Boro School District,3416920,WALLINGTON BOROUGH,125477,050,Wallington Junior Senior High School,00898,0,0,93,95,188
+05,Burlington,0380,Beverly City School District,3401740,BEVERLY CITY,56639,025,Beverly City School District,00952,24,27,35,36,122
+05,Burlington,0600,Burlington City Public School District,3402430,BURLINGTON CITY,200415,020,Burlington City High School,00966,0,0,90,110,200
+05,Burlington,0600,Burlington City Public School District,3402430,BURLINGTON CITY,200415,040,Captain James Lawrence Elementary School,00968,0,0,0,0,0
+05,Burlington,0600,Burlington City Public School District,3402430,BURLINGTON CITY,200415,080,Samuel Smith Elementary School,00974,0,0,0,0,0
+05,Burlington,0600,Burlington City Public School District,3402430,BURLINGTON CITY,200415,085,Wilbur Watts Intermediate School,00976,126,113,0,0,239
+05,Burlington,1030,Delanco Township School District,3403690,DELANCO TOWNSHIP,47054,030,M. Joan Pearson School,01032,42,37,40,36,155
+05,Burlington,1280,Edgewater Park Township School District,3404470,EDGEWATER PARK TOWNSHIP,117635,050,Mildred Magowan Elementary School,01062,0,0,0,0,0
+05,Burlington,1280,Edgewater Park Township School District,3404470,EDGEWATER PARK TOWNSHIP,117635,070,Samuel M Ridgway Middle School,01064,93,106,109,109,417
+05,Burlington,1520,Florence Township School District,3405220,FLORENCE TOWNSHIP,113278,055,Florence Riverfront School,06066,118,114,124,134,490
+05,Burlington,1520,Florence Township School District,3405220,FLORENCE TOWNSHIP,113278,050,Florence Township Memorial High School,01082,0,0,0,0,0
+05,Burlington,1520,Florence Township School District,3405220,FLORENCE TOWNSHIP,113278,070,Roebling Elementary School,01086,0,0,0,0,0
+05,Burlington,3010,Maple Shade School District,3409660,MAPLE SHADE TOWNSHIP,150747,090,Howard Yocum Elementary,01108,0,0,0,0,0
+05,Burlington,3010,Maple Shade School District,3409660,MAPLE SHADE TOWNSHIP,150747,030,Maple Shade High School,01104,0,0,174,171,345
+05,Burlington,3010,Maple Shade School District,3409660,MAPLE SHADE TOWNSHIP,150747,080,Maude M. Wilkins Elementary School,01106,0,0,0,0,0
+05,Burlington,3010,Maple Shade School District,3409660,MAPLE SHADE TOWNSHIP,150747,100,Ralph J. Steinhauer Elementary School,01110,189,166,0,0,355
+05,Burlington,3430,Mount Holly Township Public School District,3410920,MOUNT HOLLY TOWNSHIP,281617,060,F. W. Holbein Middle School,01152,114,119,106,112,451
+05,Burlington,3430,Mount Holly Township Public School District,3410920,MOUNT HOLLY TOWNSHIP,281617,050,Gertrude C. Folwell Elementary School,01150,0,0,0,0,0
+05,Burlington,3430,Mount Holly Township Public School District,3410920,MOUNT HOLLY TOWNSHIP,281617,040,John Brainerd Elementary School,01148,0,0,0,0,0
+05,Burlington,3540,New Hanover Township,3411250,NEW HANOVER TOWNSHIP,27884,050,New Hanover Township School,01168,18,13,25,18,74
+05,Burlington,3920,Palmyra Public School District,3412390,PALMYRA BOROUGH,62738,060,Charles Street School,01190,49,64,0,0,113
+05,Burlington,3920,Palmyra Public School District,3412390,PALMYRA BOROUGH,62738,301,Delaware Avenue School,06153,0,0,0,0,0
+05,Burlington,3920,Palmyra Public School District,3412390,PALMYRA BOROUGH,62738,050,Palmyra High School,01190,0,0,0,0,0
+05,Burlington,3920,Palmyra Public School District,3412390,PALMYRA BOROUGH,62738,300,Palmyra Middle School,03483,0,0,73,61,134
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,303,Denbo Crichton School,03495,188,0,0,0,188
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,110,Fort Dix Elementary School,01216,26,0,0,0,26
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,050,Helen A. Fort Middle School,01200,0,0,280,304,584
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,085,Howard L. Emmons,01208,0,0,0,0,0
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,140,Joseph S. Stackhouse School,01224,0,0,0,0,0
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,302,Marcus W. Newcomb Middle School,,0,309,0,0,309
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,300,Pemberton Early Childhood Education Center,01224,0,0,0,0,0
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,055,Pemberton Township High School,01202,0,0,0,0,0
+05,Burlington,4050,Pemberton Township School District,3412810,PEMBERTON TOWNSHIP,549833,135,Samuel T. Busansky School,01222,110,0,0,0,110
+05,Burlington,4320,Rancocas Valley Regional High School District,3413620,RANCOCAS VALLEY REGIONAL,94108,050,Rancocas Valley Regional High School,01230,0,0,0,0,0
+05,Burlington,4450,Riverside Township School District,3414010,RIVERSIDE TOWNSHIP,125477,060,Riverside Elementary School,01236,102,0,0,0,102
+05,Burlington,4450,Riverside Township School District,3414010,RIVERSIDE TOWNSHIP,125477,050,Riverside High School,01234,0,0,0,0,0
+05,Burlington,4450,Riverside Township School District,3414010,RIVERSIDE TOWNSHIP,125477,070,Riverside Middle School,00085,0,116,93,107,316
+05,Burlington,4930,Southampton Township School District,3415420,SOUTHAMPTON TOWNSHIP,44440,050,Southampton Township School #1,01242,0,0,0,0,0
+05,Burlington,4930,Southampton Township School District,3415420,SOUTHAMPTON TOWNSHIP,44440,060,Southampton Township School #2,06035,70,0,0,0,70
+05,Burlington,4930,Southampton Township School District,3415420,SOUTHAMPTON TOWNSHIP,44440,070,Southampton Township School #3,00127,0,85,90,78,253
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,303,Garfield Ecdc,03489,0,0,0,0,0
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,065,Hawthorne Park Elementary School,01276,1,0,0,0,1
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,302,J.C.Stuart Ecdc,,0,0,0,0,0
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,301,James A Cotten Intermediate School,,276,266,0,0,542
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,120,Twin Hills Elementary School,01288,0,0,0,0,0
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,080,W. R. James Sr. Elementary School,01282,0,0,0,0,0
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,053,Willingboro High School,01264,0,0,0,0,0
+05,Burlington,5805,Willingboro Public School District,3418000,WILLINGBORO TOWNSHIP,555061,057,Willingboro Memorial Middle School,06108,0,1,274,276,551
+07,Camden,0150,Audubon Public School District,3401050,AUDUBON BOROUGH,86265,010,Audubon Junior/Senior High School,01298,0,0,100,125,225
+07,Camden,0150,Audubon Public School District,3401050,AUDUBON BOROUGH,86265,300,Audubon Park Preschool,06137,0,0,0,0,0
+07,Camden,0150,Audubon Public School District,3401050,AUDUBON BOROUGH,86265,040,Haviland Avenue School,01300,0,0,0,0,0
+07,Camden,0150,Audubon Public School District,3401050,AUDUBON BOROUGH,86265,050,Mansion Avenue School,01302,82,86,0,0,168
+07,Camden,0190,Barrington School District,3401170,BARRINGTON BOROUGH,69709,010,Avon Elementary School,01308,0,0,0,0,0
+07,Camden,0190,Barrington School District,3401170,BARRINGTON BOROUGH,69709,030,Woodland Middle School,01312,50,48,67,55,220
+07,Camden,0260,Bellmawr Public School District,3401380,BELLMAWR BOROUGH,123734,015,Bell Oaks Upper Elementary School,01316,105,97,125,114,441
+07,Camden,0260,Bellmawr Public School District,3401380,BELLMAWR BOROUGH,123734,020,Bellmawr Park Elementary School,01318,0,0,0,0,0
+07,Camden,0260,Bellmawr Public School District,3401380,BELLMAWR BOROUGH,123734,030,Ethel M Burke Elementary School,01320,0,0,0,0,0
+07,Camden,0330,Berlin Borough School District,3401590,BERLIN BOROUGH,45311,020,Berlin Community School,01324,108,95,83,92,378
+07,Camden,0340,Berlin Township School District,3401620,BERLIN TOWNSHIP,173846,030,Dwight D Eisenhower Middle School,01328,54,73,63,71,261
+07,Camden,0340,Berlin Township School District,3401620,BERLIN TOWNSHIP,173846,050,John F Kennedy Elementary School,01332,0,0,0,0,0
+07,Camden,0390,Black Horse Pike Regional School District,3401770,BLACK HORSE PIKE REGIONAL,306722,020,Highland Regional High School,01336,0,0,0,0,0
+07,Camden,0390,Black Horse Pike Regional School District,3401770,BLACK HORSE PIKE REGIONAL,306722,030,Timber Creek Regional High School,00425,0,0,0,0,0
+07,Camden,0390,Black Horse Pike Regional School District,3401770,BLACK HORSE PIKE REGIONAL,306722,050,Triton Regional High School,01338,0,0,0,0,0
+07,Camden,0580,Brooklawn Public School District,3402370,BROOKLAWN BOROUGH,68562,010,Alice Costello Elementary School,01340,29,33,31,28,121
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,305,Camden Big Picture Learning Academy,00579,0,0,0,0,0
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,030,Camden High School,01346,0,0,0,0,0
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,165,Cooper'S Poynt Family School,01364,45,49,35,31,160
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,245,Creative Arts High School,01384,0,0,0,0,0
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,029,Dr. Charles E. Brimm Medical Arts High School,00087,0,0,0,0,0
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,180,Dr. Henry H. Davis Elementary School,01368,71,52,38,31,192
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,040,Eastside High School,01348,0,0,0,0,0
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,205,Forest Hill School,01374,38,14,0,0,52
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,350,Henry B. Wilson Family School,01406,50,41,32,44,167
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,025,Martha F. Wilson Early Childhood Development Center,01344,0,0,0,0,0
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,306,Morgan Village Middle School,03527,0,45,93,65,203
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,145,Octavius V. Catto Community Family School,00793,58,52,43,64,217
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,175,Riletta Twyne Cream Early Childhood Center,06084,0,0,0,0,0
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,190,Thomas H. Dudley Family School,03065,60,34,34,35,163
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,080,Veterans Memorial Family School,01354,36,76,68,91,271
+07,Camden,0680,Camden City School District,3402640,CAMDEN CITY,8612565,360,Yorkship Elementary School,01408,26,0,0,0,26
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,058,A. Russell Knight Elementary School,01422,77,0,0,0,77
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,068,Bret Harte Elementary School,01428,68,0,0,0,68
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,030,Cherry Hill High School East,01418,0,0,0,0,0
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,040,Cherry Hill High School West,01420,0,0,0,0,0
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,069,Clara Barton Elementary School,01430,89,0,0,0,89
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,062,Estelle V. Malberg Early Childhood Center,00263,0,0,0,0,0
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,073,Henry C. Beck Middle School,01436,0,197,248,256,701
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,075,Horace Mann Elementary School,01440,49,0,0,0,49
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,083,James F. Cooper Elementary School,01444,52,0,0,0,52
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,085,James Johnson Elementary School,01446,74,0,0,0,74
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,067,John A. Carusi Middle School,01426,0,296,300,263,859
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,100,Joseph D. Sharp Elementary School,01450,73,0,0,0,73
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,105,Joyce Kilmer Elementary School,01452,78,0,0,0,78
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,110,Kingston Elementary School,01454,72,0,0,0,72
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,113,Richard Stockton Elementary School,01456,67,0,0,0,67
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,074,Rosa International Middle School,00265,0,222,284,239,745
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,115,Thomas Paine Elementary School,01458,72,0,0,0,72
+07,Camden,0800,Cherry Hill School District,3403000,CHERRY HILL TOWNSHIP,623028,130,Woodcrest Elementary School,01462,65,0,0,0,65
+07,Camden,0880,Clementon Elementary School District,3403240,CLEMENTON BOROUGH,98260,010,Clementon Elementary School,05899,59,63,60,60,242
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,030,Collingswood High School,01474,0,0,0,0,0
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,040,Collingswood Middle School,01476,0,159,154,133,446
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,301,Collingswood Pre Sch Penguins Childhood Center,03497,0,0,0,0,0
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,300,Collingswood Pre School At Oaklyn,03485,0,0,0,0,0
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,050,James A. Garfield Elementary School,01478,15,0,0,0,15
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,060,Mark Newbie Elementary School,01480,23,0,0,0,23
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,070,Thomas Sharp Elementary School,01482,19,0,0,0,19
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,080,William P Tatem Elementary School,01484,39,0,0,0,39
+07,Camden,0940,Collingswood Public School District,3403420,COLLINGSWOOD BOROUGH,174274,090,Zane North Elementary School,01486,33,0,0,0,33
+07,Camden,1255,Eastern Camden County Regional School District,3404380,EASTERN CAMDEN COUNTY REG,90622,050,Eastern Camden County Regional High School,01488,0,0,0,0,0
+07,Camden,1720,Gibbsboro Elementary School District,3405850,GIBBSBOROUGH BOROUGH,17089,020,Gibbsboro Elementary School,01490,27,24,27,27,105
+07,Camden,1770,Gloucester City Public School District,3406000,GLOUCESTER CITY,401365,160,Cold Springs School,00129,0,1,0,0,1
+07,Camden,1770,Gloucester City Public School District,3406000,GLOUCESTER CITY,401365,050,Gloucester City High School,01494,0,0,0,0,0
+07,Camden,1770,Gloucester City Public School District,3406000,GLOUCESTER CITY,401365,300,Gloucester City Middle School,,159,157,175,176,667
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,100,Ann A. Mullen Middle School,00131,0,257,267,273,797
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,020,Blackwood Elementary School,01508,98,0,0,0,98
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,035,Charles W. Lewis Middle School,01510,1,224,221,259,705
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,040,Chews Elementary School,01512,114,0,0,0,114
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,050,Erial Elementary School,01514,107,0,0,0,107
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,055,Glen Landing Middle School,01516,0,214,219,234,667
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,060,Glendora Elementary School,01518,29,0,0,0,29
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,070,Gloucester Township Elementary School,01520,42,0,0,0,42
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,085,James W. Lilley Elementary School,05995,95,0,0,0,95
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,090,Loring Flemming Elementary School,01524,108,0,0,0,108
+07,Camden,1780,Gloucester Township Public Schools,3406030,GLOUCESTER TOWNSHIP,641327,180,Union Valley Elementary School,00428,84,0,0,0,84
+07,Camden,1890,Haddon Township School District,3406360,HADDON TOWNSHIP,115021,070,Clyde S. Jennings Elementary School,01544,15,0,0,0,15
+07,Camden,1890,Haddon Township School District,3406360,HADDON TOWNSHIP,115021,050,Haddon Township High School,01540,0,0,0,0,0
+07,Camden,1890,Haddon Township School District,3406360,HADDON TOWNSHIP,115021,080,Stoy Elementary School,01546,16,0,0,0,16
+07,Camden,1890,Haddon Township School District,3406360,HADDON TOWNSHIP,115021,090,Strawbridge Elementary School,01548,37,0,0,0,37
+07,Camden,1890,Haddon Township School District,3406360,HADDON TOWNSHIP,115021,060,Thomas A. Edison Elementary School,01542,18,0,0,0,18
+07,Camden,1890,Haddon Township School District,3406360,HADDON TOWNSHIP,115021,100,Van Sciver Elementary School,01550,66,0,0,0,66
+07,Camden,1890,Haddon Township School District,3406360,HADDON TOWNSHIP,115021,110,William G. Rohrer Middle School,00707,0,139,144,131,414
+07,Camden,2540,Laurel Springs School District,3408280,LAUREL SPRINGS BOROUGH,16270,050,Laurel Springs School,01566,26,27,0,0,53
+07,Camden,2560,Lawnside School District,3408340,LAWNSIDE BOROUGH,93653,060,Lawnside School District,01572,49,32,32,26,139
+07,Camden,2670,Lindenwold Public School District,3408640,LINDENWOLD BOROUGH,390533,005,Lindenwold High School,00429,0,0,0,0,0
+07,Camden,2670,Lindenwold Public School District,3408640,LINDENWOLD BOROUGH,390533,090,Lindenwold Middle School,00431,240,225,219,212,896
+07,Camden,2670,Lindenwold Public School District,3408640,LINDENWOLD BOROUGH,390533,300,Lindenwold Preschool Building,,0,0,0,0,0
+07,Camden,2670,Lindenwold Public School District,3408640,LINDENWOLD BOROUGH,390533,050,Lindenwold School Five,01580,0,0,0,0,0
+07,Camden,2670,Lindenwold Public School District,3408640,LINDENWOLD BOROUGH,390533,040,Lindenwold School Four,01578,0,0,0,0,0
+07,Camden,2890,Magnolia School District,3409300,MAGNOLIA BOROUGH,54025,050,Magnolia,01592,34,37,43,31,145
+07,Camden,3110,Merchantville School District,3409960,MERCHANTVILLE BOROUGH,62738,060,Merchantville Elementary School,01594,34,42,44,45,165
+07,Camden,3420,Mt. Ephraim School District,3410890,MOUNT EPHRAIM BOROUGH,41826,030,Mary Bray Elementary School,01600,44,0,0,0,44
+07,Camden,3420,Mt. Ephraim School District,3410890,MOUNT EPHRAIM BOROUGH,41826,020,Raymond W. Kershaw School,01598,0,48,37,39,124
+07,Camden,3770,Oaklyn Public School District,3411940,OAKLYN BOROUGH,47706,050,Oaklyn Public School,01604,41,0,0,0,41
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,300,A.E. Burling High School,03465,0,0,9,7,16
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,090,Baldwin Elementary School,01622,0,0,0,0,0
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,100,Benjamin Franklin Elementary School,01624,0,0,0,0,0
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,120,Delair Elementary School,01630,0,0,0,0,0
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,130,G.H. Carson Elementary School,01632,0,0,0,0,0
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,140,George B. Fine Elementary School,01634,0,0,0,0,0
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,055,Howard M. Phifer Middle School,01612,0,333,315,340,988
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,050,Pennsauken High School,01610,0,0,0,0,0
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,175,Pennsauken Intermediate School,00493,334,0,0,0,334
+07,Camden,4060,Pennsauken Township Board Of Education School District,3412870,PENNSAUKEN TOWNSHIP,1068733,180,Roosevelt Science Technology Engineering And Mathematics (St,01638,21,19,20,21,81
+07,Camden,4110,Pine Hill School District,3412990,PINE HILL BOROUGH,223070,060,Dr. Albert M. Bean School,01642,46,0,0,0,46
+07,Camden,4110,Pine Hill School District,3412990,PINE HILL BOROUGH,223070,070,John H. Glenn School,01644,80,0,0,0,80
+07,Camden,4110,Pine Hill School District,3412990,PINE HILL BOROUGH,223070,010,Overbrook Senior High School,00432,0,0,0,0,0
+07,Camden,4110,Pine Hill School District,3412990,PINE HILL BOROUGH,223070,100,Pine Hill Middle School,00433,0,94,112,117,323
+07,Camden,4590,Runnemede Public School District,3414430,RUNNEMEDE BOROUGH,78423,020,Aline Bingham Elementary School,01650,0,0,0,0,0
+07,Camden,4590,Runnemede Public School District,3414430,RUNNEMEDE BOROUGH,78423,030,Grade Downing Elementary School,01652,0,0,0,0,0
+07,Camden,4590,Runnemede Public School District,3414430,RUNNEMEDE BOROUGH,78423,040,Mary E. Volz Elementary School,01654,67,73,84,95,319
+07,Camden,4790,Somerdale School District,3415000,SOMERDALE BOROUGH,47625,020,Somerdale Park School,01660,30,46,44,53,173
+07,Camden,5035,Sterling Regional School District,3402880,STERLING HIGH SCHOOL DIST,53153,050,Sterling High School,01662,0,0,0,0,0
+07,Camden,5080,Stratford School District,3415870,STRATFORD BOROUGH,58382,045,Parkview Elementary School,01666,0,0,1,0,1
+07,Camden,5080,Stratford School District,3415870,STRATFORD BOROUGH,58382,060,Samuel S. Yellin Elementary School,01670,95,95,120,121,431
+07,Camden,5400,Voorhees Township School District,3416830,VOORHEES TOWNSHIP,177759,020,Edward T. Hamilton,01678,85,0,0,0,85
+07,Camden,5400,Voorhees Township School District,3416830,VOORHEES TOWNSHIP,177759,055,Kresson School,01678,74,0,0,0,74
+07,Camden,5400,Voorhees Township School District,3416830,VOORHEES TOWNSHIP,177759,090,Osage School,01680,100,0,0,0,100
+07,Camden,5400,Voorhees Township School District,3416830,VOORHEES TOWNSHIP,177759,095,Signal Hill School,06061,74,0,0,0,74
+07,Camden,5400,Voorhees Township School District,3416830,VOORHEES TOWNSHIP,177759,100,Voorhees Middle School,01682,3,320,325,334,982
+07,Camden,5560,Waterford Township School District,3417250,WATERFORD TOWNSHIP,104150,040,Atco Elementary School,01686,0,0,0,0,0
+07,Camden,5560,Waterford Township School District,3417250,WATERFORD TOWNSHIP,104150,060,Thomas Richards Early Childhood Center,05924,0,0,0,0,0
+07,Camden,5560,Waterford Township School District,3417250,WATERFORD TOWNSHIP,104150,100,Waterford Elementary School,06011,114,113,0,0,227
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,300,Winslow Township Early Childhood Education Center,06173,0,0,0,0,0
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,070,Winslow Township Elementary School Five,06062,186,197,0,0,383
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,060,Winslow Township Elementary School Four,01698,0,0,0,0,0
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,030,Winslow Township Elementary School One,01692,0,0,0,0,0
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,080,Winslow Township Elementary School Six,00060,168,190,0,0,358
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,050,Winslow Township Elementary School Three,01696,0,0,0,0,0
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,040,Winslow Township Elementary School Two,01694,0,0,0,0,0
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,010,Winslow Township High School,00437,0,0,0,0,0
+07,Camden,5820,Winslow Township School District,3418060,WINSLOW TOWNSHIP,684460,020,Winslow Township Middle School,00439,0,0,389,401,790
+07,Camden,5900,Woodlynne School District,3418270,WOODLYNNE BOROUGH,172986,050,Woodlynne Boro Public School,01700,48,41,42,35,166
+09,Cape May,0170,Avalon School District,3401110,AVALON BOROUGH,18299,010,Avalon Elementary School,01702,13,24,18,14,69
+09,Cape May,0710,Cape May City School District,3402700,CAPE MAY CITY,25270,050,Cape May City Elementary School,01704,15,10,0,0,25
+09,Cape May,1080,Dennis Township School District,3403840,DENNIS TOWNSHIP,67095,050,Dennis Township Elementary/Middle Schools,06115,58,68,53,68,247
+09,Cape May,1080,Dennis Township School District,3403840,DENNIS TOWNSHIP,67095,040,Dennis Township Primary School,01716,0,0,0,0,0
+09,Cape May,2820,Lower Cape May Regional School District,3409090,LOWER CAPE MAY REGIONAL,182987,050,Lower Cape May Regional High School,01720,0,0,0,0,0
+09,Cape May,2820,Lower Cape May Regional School District,3409090,LOWER CAPE MAY REGIONAL,182987,060,Richard M. Teitelman Middle School,01722,0,0,197,197,394
+09,Cape May,2840,Lower Township Elementary School District,3409150,LOWER TOWNSHIP,207386,080,Carl T. Mitnick School,06054,0,0,0,0,0
+09,Cape May,2840,Lower Township Elementary School District,3409150,LOWER TOWNSHIP,207386,070,David C. Douglass Memorial School,05909,0,0,0,0,0
+09,Cape May,2840,Lower Township Elementary School District,3409150,LOWER TOWNSHIP,207386,060,Maud Abrams School,01728,0,0,0,0,0
+09,Cape May,2840,Lower Township Elementary School District,3409150,LOWER TOWNSHIP,207386,050,Sandman Consolidated School,01726,171,161,0,0,332
+09,Cape May,3130,Middle Township Public School District,3410020,MIDDLE TOWNSHIP,309336,080,Middle Township Elementary #1,01734,0,0,0,0,0
+09,Cape May,3130,Middle Township Public School District,3410020,MIDDLE TOWNSHIP,309336,085,Middle Township Elementary #2,00033,189,0,0,0,189
+09,Cape May,3130,Middle Township Public School District,3410020,MIDDLE TOWNSHIP,309336,091,Middle Township Elementary #4,01738,0,176,179,189,544
+09,Cape May,3130,Middle Township Public School District,3410020,MIDDLE TOWNSHIP,309336,050,Middle Township High School,01732,0,0,0,0,0
+09,Cape May,3680,North Wildwood School District,3411670,NORTH WILDWOOD CITY,68838,060,Margaret Mace Elementary School,01742,27,14,19,20,80
+09,Cape May,3780,Ocean City School District,3411970,OCEAN CITY,143776,050,Ocean City High School,01746,0,0,0,0,0
+09,Cape May,3780,Ocean City School District,3411970,OCEAN CITY,143776,060,Ocean City Intermediate School,01748,63,62,75,61,261
+09,Cape May,3780,Ocean City School District,3411970,OCEAN CITY,143776,070,Ocean City Primary School,01750,0,0,0,0,0
+09,Cape May,5790,Wildwood City School District,3417940,WILDWOOD CITY,434059,060,Glenwood Avenue Elementary School,01770,55,0,0,0,55
+09,Cape May,5790,Wildwood City School District,3417940,WILDWOOD CITY,434059,050,Wildwood High School,01768,0,0,0,0,0
+09,Cape May,5790,Wildwood City School District,3417940,WILDWOOD CITY,434059,070,Wildwood Middle School,06039,0,61,51,45,157
+09,Cape May,5800,Wildwood Crest Borough School District,3417970,WILDWOOD CREST BOROUGH,36824,030,Crest Memorial School,01776,22,29,22,20,93
+09,Cape May,5840,Woodbine School District,3418090,WOODBINE BOROUGH,55509,050,Woodbine Elementary School,01780,18,21,25,20,84
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,020,Bridgeton High School,01784,0,0,0,0,0
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,030,Broad Street School,01786,91,100,116,108,415
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,050,Buckshutem Road School,01788,87,59,56,61,263
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,055,Cherry Street School,01790,67,40,66,51,224
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,150,Geraldyn O Foster Early Childhood Center,00581,0,0,0,0,0
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,060,Indian Ave School,01794,61,82,76,88,307
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,100,Quarter Mile Lane School,01800,60,78,56,61,255
+11,Cumberland,0540,Bridgeton City School District,3402250,BRIDGETON CITY,3390282,130,West Avenue School,01804,65,52,63,67,247
+11,Cumberland,0950,Commercial Township School District,3403480,COMMERCIAL TOWNSHIP,351238,025,Commercial Township School,01810,41,52,46,12,151
+11,Cumberland,0997,Cumberland Regional School District,3403620,CUMBERLAND REGIONAL,203907,030,Cumberland Regional High School,01820,0,0,0,0,0
+11,Cumberland,1020,Deerfield Township School District,3403660,DEERFIELD TOWNSHIP,48797,040,Deerfield Township Elementary School,01826,27,32,37,36,132
+11,Cumberland,1120,Downe Township School District,3403960,DOWNE TOWNSHIP,89027,045,Downe Township Elementary School,01832,17,16,11,16,60
+11,Cumberland,1460,Fairfield Township School District,3405040,FAIRFIELD TOWNSHIP,134798,070,Fairfield Township School,00811,54,50,52,55,211
+11,Cumberland,2270,Hopewell Township School District,3407500,HOPEWELL TOWNSHIP,56639,060,Hopewell Crest,01854,63,50,51,55,219
+11,Cumberland,2570,Lawrence Township School District,3408370,LAWRENCE TOWNSHIP,85753,030,Myron L. Powell Elementary School,01856,49,58,55,49,211
+11,Cumberland,3050,Maurice River Township School District,3409780,MAURICE RIVER TOWNSHIP,103977,065,Maurice River Township School,01862,39,33,38,41,151
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,068,Child Family Center,01874,0,0,0,0,0
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,075,Holly Heights Elementary School,01878,87,0,0,0,87
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,077,Lakeside Middle School,00271,0,276,326,327,929
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,050,Millville High School,01868,0,0,0,0,0
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,080,Mount Pleasant Elementary School,01880,38,0,0,0,38
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,065,R. M. Bacon Elementary School,01872,48,0,0,0,48
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,085,Rieck Avenue Elementary School,01882,68,0,0,0,68
+11,Cumberland,3230,Millville School District,3410320,MILLVILLE CITY,1793990,100,Silver Run Elementary School,00061,77,0,0,0,77
+11,Cumberland,5300,Upper Deerfield Township School District,3416530,UPPER DEERFIELD TOWNSHIP,477698,050,Charles F. Seabrook School,01894,0,0,0,0,0
+11,Cumberland,5300,Upper Deerfield Township School District,3416530,UPPER DEERFIELD TOWNSHIP,477698,060,Elizabeth F. Moore School,01896,90,1,0,0,91
+11,Cumberland,5300,Upper Deerfield Township School District,3416530,UPPER DEERFIELD TOWNSHIP,477698,070,Woodruff Middle School,01898,0,82,90,81,253
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,065,Anthony Rossi Elementary School,01910,105,0,0,0,105
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,176,Casimer M. Dallago Jr. Impact Center,00225,0,0,0,0,0
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,095,Dane Barse Elementary School,01916,38,0,0,0,38
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,260,Dr. William Mennies Elementary School,05921,103,0,0,0,103
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,120,Edward Johnstone Middle School,01928,0,101,120,134,355
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,075,Gloria M Sabater Elementary School,03031,110,0,0,0,110
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,115,John H. Winslow Elementary School,01924,70,0,0,0,70
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,135,Marie Durand Elementary School,01930,84,0,0,0,84
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,270,Pauline J. Petway Elementary School,00807,88,0,0,0,88
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,301,Sgt. Dominick Pilla Middle School,,0,214,199,207,620
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,230,Solve D'Ippolito Elementary School,01948,95,0,0,0,95
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,280,Thomas W. Wallace Jr. Middle School,00823,0,226,217,252,695
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,060,Veterans Memorial Middle,01908,0,218,208,177,603
+11,Cumberland,5390,Vineland Public School District,3416800,VINELAND CITY,3296200,050,Vineland Senior High School,01902,0,0,0,0,0
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,020,Belleville High School,01954,0,0,0,0,0
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,025,Belleville Middle School,01956,0,0,320,366,686
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,100,Belleville Ps10,01974,23,21,0,0,44
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,050,Belleville Ps3,01962,42,55,0,0,97
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,055,Belleville Ps4,01964,50,75,0,0,125
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,060,Belleville Ps5,01966,47,62,0,0,109
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,070,Belleville Ps7,01968,44,54,0,0,98
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,080,Belleville Ps8,01970,61,80,0,0,141
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,090,Belleville Ps9,01972,19,16,0,0,35
+13,Essex,0250,Belleville Public School District,3401350,BELLEVILLE TOWN,582074,300,Hornblower Early Childhood Center,03499,0,0,0,0,0
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,050,Berkeley Elementary School,01986,60,70,0,0,130
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,020,Bloomfield High School,01980,0,0,0,1,1
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,030,Bloomfield Middle School,01982,0,2,485,459,946
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,060,Brookdale Elementary School,01988,39,43,0,0,82
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,080,Carteret Elementary School,01992,45,53,0,0,98
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,100,Demarest Elementary School,01994,70,76,0,0,146
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,110,Fairview Elementary School,01996,86,69,0,0,155
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,130,Franklin Elementary School,02000,45,54,0,0,99
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,140,Oak View Elementary School,02002,51,37,0,0,88
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,120,The Early Childhood Center @ Forest Glen,00133,0,0,0,0,0
+13,Essex,0410,Bloomfield Township School District,3401830,BLOOMFIELD TOWNSHIP,624335,150,Watsessing Elementary School,02004,40,58,0,0,98
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,107,Althea Gibson Academy,00275,0,0,0,0,0
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,093,Benjamin Banneker Academy,00273,75,39,44,36,194
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,140,Cicely L. Tyson Community Elementary School,02062,76,0,0,0,76
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,150,Cicely L. Tyson Community Middle/High School,02064,0,111,97,95,303
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,110,Dionne Warwick Institute,02054,71,0,0,0,71
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,035,East Orange Campus High School,00494,0,0,0,0,0
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,030,East Orange Stem Academy High School,02040,0,106,100,63,269
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,120,Ecole Toussaint Louverture,02058,40,0,0,0,40
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,050,"Edward T. Bowser, Sr. School Of Excellence",02044,86,0,0,0,86
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,130,Gordon Parks Academy,02060,0,0,0,0,0
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,170,J. Garfield Jackson Sr. Academy,05901,33,0,0,0,33
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,070,John L. Costley Middle School,05930,0,0,218,116,334
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,080,Langston Hughes Elementary School,02048,80,0,0,0,80
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,100,Mildred Barry Garvin Elementary,02052,54,0,0,0,54
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,095,Patrick F. Healy Middle School,05931,0,0,100,222,322
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,060,Shelia Y. Oliver Academy,02046,49,34,34,28,145
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,135,Sojourner Truth Middle School,05932,0,263,1,0,264
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,210,Wahlstrom Early Childhood Academy,00381,0,0,0,0,0
+13,Essex,1210,East Orange School District,3404230,EAST ORANGE,4190208,090,Whitney E. Houston Academy,02050,40,57,45,42,184
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,071,Augusta Preschool Academy,02949,0,0,0,0,0
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,080,Berkeley Terrace Elementary School,02108,40,0,0,0,40
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,090,Chancellor Avenue Elementary School,02110,82,0,0,0,82
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,100,Florence Avenue Elementary School,05965,114,0,0,0,114
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,110,Grove Street Elementary School,02114,71,0,0,0,71
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,050,Irvington High School,02104,0,0,0,0,0
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,120,Madison Avenue,02116,67,0,0,0,67
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,131,Mt. Vernon Avenue Elementary School,02945,73,0,0,0,73
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,125,Thurgood Marshall Elementary School,00089,32,0,0,0,32
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,140,Union Avenue Middle School,02122,0,231,257,247,735
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,136,University Elementary School,02947,57,0,0,0,57
+13,Essex,2330,Irvington Public School District,3407680,IRVINGTON TOWNSHIP,3011235,135,University Middle School,02120,0,262,227,230,719
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,100,Bradford Elementary School,02168,61,0,0,0,61
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,127,Buzz Aldrin Middle School,02178,0,211,213,194,618
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,060,Charles H. Bullock School,05984,89,0,0,0,89
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,110,Edgemont Elementary School,02170,41,0,0,0,41
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,116,Glenfield Middle School,02172,0,164,181,168,513
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,123,Hillside Elementary School,02176,159,0,0,0,159
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,050,Montclair High School,02166,0,0,0,0,0
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,130,Nishuane Elementary School,02180,0,0,0,0,0
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,140,Northeast Elementary School,02182,69,0,0,0,69
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,165,Renaissance Middle School At The Rand Building,00181,0,72,62,69,203
+13,Essex,3310,Montclair Public School District,3410560,MONTCLAIR TOWN,372074,170,Watchung Elementary School,02184,71,0,0,0,71
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,170,Abington Avenue School,02222,96,104,103,102,405
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,087,American History High School,00791,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,200,Ann Street School,02228,128,123,130,123,504
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,010,Arts High School,02188,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,220,Avon Avenue School,02232,43,50,44,54,191
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,304,Bard Early College High School,,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,020,Barringer High School,02190,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,225,Belmont Runyon Elementary School,02234,41,42,49,47,179
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,270,Branch Brook School,02244,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,290,Bruce Street School,02248,2,8,3,7,20
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,310,Camden Street Elementary School,02252,61,77,62,57,257
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,030,Central High School,02192,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,330,Chancellor Avenue School,02256,50,52,57,50,209
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,415,Dr. E. Alma Flagg School,05976,56,60,64,67,247
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,440,Dr. William H. Horton Elementary School,02280,66,64,91,93,314
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,307,Eagle Academy For Young Men Of Newark,,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,040,East Side High School,02194,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,303,East Ward Elementary School,,105,103,100,0,308
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,390,Elliott Street Elementary School,02270,74,83,92,106,355
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,410,First Avenue School,02274,123,117,115,110,465
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,420,Fourteenth Avenue School,02276,18,8,16,15,57
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,430,Franklin Elementary School,02278,74,109,78,78,339
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,435,George Washington Carver Elementary School,05912,68,72,71,95,306
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,350,Grover Cleveland Elementary School,02262,31,35,36,35,137
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,455,Harriet Tubman Elementary School,02282,27,40,32,46,145
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,460,Hawkins Street School,02284,64,77,74,83,298
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,470,Hawthorne Avenue School,02288,49,42,51,36,178
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,322,Ironbound Academy Elementary School,06138,50,37,0,0,87
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,565,Ivy Hill Elementary School,02937,47,52,53,47,199
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,477,John F. Kennedy School,02296,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,480,Lafayette Street School,02298,119,107,114,128,468
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,490,Lincoln Elementary School,02302,37,51,55,48,191
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,495,Louise A. Spencer Elementary School,02304,75,83,80,80,318
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,301,Luis Muñoz Marin Elementary School,,58,64,76,82,280
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,050,Malcolm X Shabazz High School,02198,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,520,Mckinley Elementary School,02318,97,92,80,80,349
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,321,Michelle Obama Elementary School,03531,11,0,0,0,11
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,570,Mt Vernon Place School,02326,93,90,106,93,382
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,323,Nelson Mandela Elementary School,06154,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,320,Newark Sch Of Data Science And Information Technology,03529,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,319,Newark School Of Fashion & Design,03528,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,318,Newark School Of Global Studies,03505,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,045,Newark Vocational High School,02196,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,004,Nj Regional Day School - Newark,05985,2,5,3,10,20
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,590,Oliver Street School,02330,107,95,118,117,437
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,581,Park Elementary School,03061,75,83,84,79,321
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,370,Peshine Avenue School,02266,51,49,64,65,229
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,605,Quitman Street School,02334,55,52,57,66,230
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,575,Rafael Hernandez School,00091,63,64,47,67,241
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,610,Ridge Street School,02338,60,62,63,63,248
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,615,Roberto Clemente Elementary School,02342,80,81,90,91,342
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,317,Salome Ureña Elementary School,,53,56,51,48,208
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,055,Science Park High School,02200,0,0,51,52,103
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,315,Sir Isaac Newton Elementary School,03503,21,0,0,0,21
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,670,South 17th Street School,02354,37,35,48,24,144
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,640,South Street Elementary School,02352,82,75,91,89,337
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,690,Speedway Avenue School,02356,61,54,56,45,216
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,710,Sussex Avenue School,02360,54,60,62,64,240
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,056,Technology High School,00139,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,715,Thirteenth Avenue School,02364,78,75,83,87,323
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,057,University High School,02202,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,070,Weequahic High School,02206,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,080,West Side High School,02208,0,0,0,0,0
+13,Essex,3570,Newark Public School District,3411340,NEWARK CITY,31066829,750,Wilson Avenue School,02368,116,110,113,125,464
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,303,Central Elementary School,03507,0,0,0,0,0
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,070,Cleveland Street Elementary School,02400,23,33,27,0,83
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,080,Forest Street Community Elementary School,02402,33,45,34,0,112
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,090,Heywood Avenue Elementary School,02404,36,44,36,0,116
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,100,Lincoln Avenue Elementary School,02406,101,84,89,0,274
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,110,Oakwood Avenue Community School,02408,26,28,30,0,84
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,300,Orange Early Childhood Center,,0,0,0,0,0
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,050,Orange High School,02396,0,0,0,0,0
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,115,Orange Preparatory Academy School Of Inquiry And Innovation,02410,0,0,0,397,397
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,120,Park Avenue Elementary School,02412,44,53,54,0,151
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,105,Rosa Parks Community School,06117,99,134,130,0,363
+13,Essex,3880,Orange Board Of Education School District,3412270,CITY OF ORANGE TOWNSHIP,1361512,302,Stem Innovation Academy Of The Oranges,03506,0,0,0,0,0
+13,Essex,4530,Roseland School District,3414250,ROSELAND BOROUGH,24398,020,Lester C Noecker,02418,66,73,0,0,139
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,300,Betty Maddalena Early Learning Center,,0,0,0,0,0
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,070,Edison Middle School,02472,0,477,0,0,477
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,120,Gregory Elementary School,02482,86,0,0,0,86
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,130,Hazel Avenue Elementary School,02484,59,0,0,0,59
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,150,Kelly Elementary School,02488,81,0,0,0,81
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,135,Liberty Middle School,06112,0,0,270,289,559
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,140,Mount Pleasant Elementary School,00182,48,0,0,0,48
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,160,Redwood Elementary School,02490,69,0,0,0,69
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,090,Roosevelt Middle School,02476,0,15,238,219,472
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,170,St. Cloud Elementary School,02492,62,0,0,0,62
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,180,Washington Elementary School,02494,59,0,0,0,59
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,301,West Orange Early Childhood Learning Center,06139,0,0,0,0,0
+13,Essex,5680,West Orange Public Schools,3417610,WEST ORANGE TOWN,519335,050,West Orange High School,02468,0,0,0,0,0
+15,Gloucester,0860,Clayton Public School District,3403180,CLAYTON BOROUGH,102821,030,Clayton High School,02498,0,0,0,0,0
+15,Gloucester,0860,Clayton Public School District,3403180,CLAYTON BOROUGH,102821,045,Clayton Middle School,02502,0,83,103,113,299
+15,Gloucester,0860,Clayton Public School District,3403180,CLAYTON BOROUGH,102821,040,Herma S. Simmons Elementary School,02500,94,0,0,0,94
+15,Gloucester,4940,Delsea Regional High School District,3415450,DELSEA REGIONAL HIGH SCHOOL DISTRICT,127220,050,Delsea Regional High School,02630,0,0,0,0,0
+15,Gloucester,4940,Delsea Regional High School District,3415450,DELSEA REGIONAL HIGH SCHOOL DISTRICT,127220,060,Delsea Regional Middle School,06060,0,0,261,249,510
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,030,Central Early Childhood Center,00708,0,0,0,0,0
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,040,Deptford Township High School,02512,0,0,0,0,0
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,045,Deptford Township Middle School,02514,0,284,314,297,895
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,090,Good Intent Elementary School,02518,67,0,0,0,67
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,105,Lake Tract Elementary School,02520,90,0,0,0,90
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,120,Oak Valley Elementary School,02524,75,0,0,0,75
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,130,Pine Acres Early Childhood Center,02526,0,0,0,0,0
+15,Gloucester,1100,Deptford Township Public School District,3403900,DEPTFORD TOWNSHIP,399958,140,Shady Lane Elementary School,02528,90,0,0,0,90
+15,Gloucester,1330,Elk Township School District,3404620,ELK TOWNSHIP,34855,010,Aura Elementary School,02538,37,43,0,0,80
+15,Gloucester,1715,Gateway Regional High School District,3405820,GATEWAY REGIONAL,81037,050,Gateway Regional High School,02554,0,0,160,155,315
+15,Gloucester,1730,Glassboro School District,3405880,GLASSBORO,354647,065,Dorothy L. Bullock School,00064,122,0,0,0,122
+15,Gloucester,1730,Glassboro School District,3405880,GLASSBORO,354647,050,Glassboro High School,02558,0,0,0,0,0
+15,Gloucester,1730,Glassboro School District,3405880,GLASSBORO,354647,080,J. Harvey Rodgers School,02566,0,0,0,0,0
+15,Gloucester,1730,Glassboro School District,3405880,GLASSBORO,354647,090,Thomas E. Bowe Middle School,02568,0,146,128,138,412
+15,Gloucester,1830,Greenwich Township School District,3406180,GREENWICH TOWNSHIP,44440,050,Broad Street Elementary School,02574,39,0,0,0,39
+15,Gloucester,1830,Greenwich Township School District,3406180,GREENWICH TOWNSHIP,44440,060,Nehaunsey Middle School,06091,0,48,41,48,137
+15,Gloucester,2750,Logan Township School District,3408880,LOGAN TOWNSHIP,82780,300,Logan Middle School,,0,72,93,93,258
+15,Gloucester,2750,Logan Township School District,3408880,LOGAN TOWNSHIP,82780,040,Logan Township Elementary School,02582,51,0,0,0,51
+15,Gloucester,2750,Logan Township School District,3408880,LOGAN TOWNSHIP,82780,025,The Francis E Donnelly Early Childhood Learning Center,00443,0,0,0,0,0
+15,Gloucester,2990,Mantua Township School District,3409600,MANTUA TOWNSHIP,82780,030,Centre City Elementary School,02586,0,0,0,0,0
+15,Gloucester,2990,Mantua Township School District,3409600,MANTUA TOWNSHIP,82780,040,J. Mason Tomlin Elementary School,02588,160,139,0,0,299
+15,Gloucester,2990,Mantua Township School District,3409600,MANTUA TOWNSHIP,82780,050,Sewell Elementary School,02590,0,0,0,0,0
+15,Gloucester,3280,Monroe Township Public School District,3410470,MONROE TOWNSHIP,399087,075,Holly Glen Elementary School,02596,1,0,0,0,1
+15,Gloucester,3280,Monroe Township Public School District,3410470,MONROE TOWNSHIP,399087,090,Oak Knoll Elementary School,00397,2,0,0,0,2
+15,Gloucester,3280,Monroe Township Public School District,3410470,MONROE TOWNSHIP,399087,095,Radix Elementary,05938,0,0,0,0,0
+15,Gloucester,3280,Monroe Township Public School District,3410470,MONROE TOWNSHIP,399087,100,Whitehall Elementary School,02600,0,0,0,0,0
+15,Gloucester,3280,Monroe Township Public School District,3410470,MONROE TOWNSHIP,399087,050,Williamstown High School,02594,0,0,0,0,0
+15,Gloucester,3280,Monroe Township Public School District,3410470,MONROE TOWNSHIP,399087,110,Williamstown Middle School,00183,388,428,426,452,1694
+15,Gloucester,3490,National Park Boro School District,3411100,NATIONAL PARK BOROUGH,27012,050,National Park School,02602,37,39,0,0,76
+15,Gloucester,4020,Paulsboro School District,3412720,PAULSBORO BOROUGH,349458,060,Billingsport Elementary School,02610,0,0,0,0,0
+15,Gloucester,4020,Paulsboro School District,3412720,PAULSBORO BOROUGH,349458,070,Loudenslager Elementary School,02612,91,71,2,0,164
+15,Gloucester,4020,Paulsboro School District,3412720,PAULSBORO BOROUGH,349458,050,Paulsboro High School,02608,0,0,0,0,0
+15,Gloucester,4020,Paulsboro School District,3412720,PAULSBORO BOROUGH,349458,300,Paulsboro Junior High School,,0,0,81,74,155
+15,Gloucester,4140,Pitman Boro School District,3413080,PITMAN BOROUGH,94108,065,Memorial Elementary School,02620,0,0,0,0,0
+15,Gloucester,4140,Pitman Boro School District,3413080,PITMAN BOROUGH,94108,300,Pitman Elementary School,06155,98,100,0,0,198
+15,Gloucester,4140,Pitman Boro School District,3413080,PITMAN BOROUGH,94108,050,Pitman Jr./Sr. High School,02616,0,0,75,91,166
+15,Gloucester,4880,South Harrison Township School District,3415270,SOUTH HARRISON TOWNSHIP,14813,050,South Harrison Elementary School,02628,34,51,0,0,85
+15,Gloucester,5120,Swedesboro-Woolwich School District,3415990,SWEDESBORO-WOOLWICH,33983,080,General Charles G. Harker School,02995,223,1,0,0,224
+15,Gloucester,5120,Swedesboro-Woolwich School District,3415990,SWEDESBORO-WOOLWICH,33983,050,Governor Charles C. Stratton,00709,0,0,0,0,0
+15,Gloucester,5120,Swedesboro-Woolwich School District,3415990,SWEDESBORO-WOOLWICH,33983,070,Margaret C. Clifford School,00184,0,1,0,0,1
+15,Gloucester,5120,Swedesboro-Woolwich School District,3415990,SWEDESBORO-WOOLWICH,33983,060,Walter Hill School,02634,0,227,0,0,227
+15,Gloucester,1590,Township Of Franklin School District,3405430,FRANKLIN TOWNSHIP,112406,070,Caroline L. Reutter School,02544,181,207,0,0,388
+15,Gloucester,1590,Township Of Franklin School District,3405430,FRANKLIN TOWNSHIP,112406,095,Main Road School,02550,4,1,0,0,5
+15,Gloucester,1590,Township Of Franklin School District,3405430,FRANKLIN TOWNSHIP,112406,080,Mary F. Janvier School,02546,0,0,0,0,0
+15,Gloucester,5620,West Deptford Township School District,3417430,WEST DEPTFORD TOWNSHIP,164689,070,Green-Fields Elementary School,02666,0,0,0,0,0
+15,Gloucester,5620,West Deptford Township School District,3417430,WEST DEPTFORD TOWNSHIP,164689,100,Oakview Elementary School,02670,0,0,0,0,0
+15,Gloucester,5620,West Deptford Township School District,3417430,WEST DEPTFORD TOWNSHIP,164689,111,Red Bank Elementary School,02672,0,0,0,0,0
+15,Gloucester,5620,West Deptford Township School District,3417430,WEST DEPTFORD TOWNSHIP,164689,050,West Deptford High School,02662,0,0,0,0,0
+15,Gloucester,5620,West Deptford Township School District,3417430,WEST DEPTFORD TOWNSHIP,164689,130,West Deptford Middle School,02676,241,199,193,224,857
+15,Gloucester,5740,Westville Boro Public School District,3417790,WESTVILLE BOROUGH,47054,040,Parkview Elementary School,02684,47,38,0,0,85
+15,Gloucester,5860,Woodbury City Public School District,3418150,WOODBURY CITY,331330,090,Evergreen Avenue Elementary School,02692,42,0,0,0,42
+15,Gloucester,5860,Woodbury City Public School District,3418150,WOODBURY CITY,331330,100,Walnut Street School,02694,23,0,0,0,23
+15,Gloucester,5860,Woodbury City Public School District,3418150,WOODBURY CITY,331330,110,West End Memorial Elementary School,02696,57,0,0,0,57
+15,Gloucester,5860,Woodbury City Public School District,3418150,WOODBURY CITY,331330,050,Woodbury Jr-Sr High School,02688,0,118,130,118,366
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,010,Bayonne Alternative High School,,0,0,0,0,0
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,020,Bayonne High School,02704,0,0,0,0,0
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,050,Henry E. Harris Community School,02714,66,79,81,64,290
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,060,Horace Mann Community School,02716,69,74,81,75,299
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,040,John M. Bailey Community School,02712,67,77,68,56,268
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,070,Lincoln Community School #5,02718,48,45,45,52,190
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,080,Mary J Donohoe Community School,02720,55,53,50,52,210
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,140,Nicholas Oresko Community School,00141,26,32,33,28,119
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,090,Philip G. Vroom Community School,02722,48,51,38,47,184
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,030,Walter F. Robinson Community School,02710,103,99,109,112,423
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,120,Washington Community School #9,02728,68,70,78,67,283
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,085,William Shemin Midtown Community School #8,00001,127,127,125,138,517
+17,Hudson,0220,Bayonne School District,3401260,BAYONNE CITY,1634686,130,Woodrow Wilson Community School,02730,73,72,72,74,291
+17,Hudson,1200,East Newark School District,3404200,EAST NEWARK BOROUGH,58801,050,East Newark Elementary School,02732,11,20,18,24,73
+17,Hudson,1850,Guttenberg School District,3406240,GUTTENBERG TOWN,431737,050,Anna L. Klein,02734,116,95,108,126,445
+17,Hudson,2060,Harrison Public Schools,3406870,HARRISON TOWN,358243,061,Hamilton Intermediate School,02933,142,0,0,0,142
+17,Hudson,2060,Harrison Public Schools,3406870,HARRISON TOWN,358243,050,Harrison High School,02738,0,0,0,0,0
+17,Hudson,2060,Harrison Public Schools,3406870,HARRISON TOWN,358243,300,Kennedy Elementary School,03509,0,0,0,0,0
+17,Hudson,2060,Harrison Public Schools,3406870,HARRISON TOWN,358243,060,Lincoln Elementary School,02740,0,0,0,0,0
+17,Hudson,2060,Harrison Public Schools,3406870,HARRISON TOWN,358243,070,Washington Middle School,02742,0,143,163,160,466
+17,Hudson,2210,Hoboken Public School District,3407350,HOBOKEN CITY,381254,005,Hoboken High School,02746,0,0,0,0,0
+17,Hudson,2210,Hoboken Public School District,3407350,HOBOKEN CITY,381254,300,Hoboken Middle School,,0,153,137,148,438
+17,Hudson,2210,Hoboken Public School District,3407350,HOBOKEN CITY,381254,050,Joseph F Brandt Elementary School,02756,81,0,0,0,81
+17,Hudson,2210,Hoboken Public School District,3407350,HOBOKEN CITY,381254,065,Thomas G. Connors Elementary School,00065,58,0,0,0,58
+17,Hudson,2210,Hoboken Public School District,3407350,HOBOKEN CITY,381254,070,Wallace Elementary School,02764,83,0,0,0,83
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,095,Academy I,00142,0,130,150,135,415
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,320,Alexander D. Sullivan School,02830,140,0,0,0,140
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,240,Alfred Zampella School,02812,71,70,71,71,283
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,220,Chaplain Charles Watters School,02808,86,92,51,96,325
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,120,Charles E. Trefurt School,02788,105,0,0,0,105
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,250,Christa Mcauliffe School,02814,89,94,101,102,386
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,340,Cornelia F. Bradford School,02834,84,0,0,0,84
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,075,Dr Ronald Mcnair High School,02778,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,330,Dr. Charles P. Defuccio School,02832,33,32,23,23,111
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,190,Dr. Maya Angelou Elementary School,02802,66,0,0,0,66
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,110,Dr. Michael Conti School,02786,65,48,47,40,200
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,270,Dr. Paul Rafalides School,02822,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,345,Ezra L. Nolan School,02836,0,92,78,80,250
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,100,Frank R Conwell School,02784,71,0,0,0,71
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,155,Franklin L. Williams School,06114,0,304,293,309,906
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,260,Gladys Nunery School,02816,34,0,0,0,34
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,050,Henry Snyder High School,02772,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,002,Infinity Institute,03121,0,29,48,19,96
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,301,Innovation High School,,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,350,James F. Murray School,02842,68,82,84,62,296
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,060,James J Ferris High School,02774,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,360,Joseph H. Brensinger School,02846,133,101,86,95,415
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,370,Jotham W. Wakeman School,02848,82,0,0,0,82
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,150,Julia A. Barnes School,02794,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,082,Liberty High School,00391,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,070,Lincoln High School,02776,0,0,0,0,0
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,210,Mahatma K. Gandhi School,02806,81,82,58,79,300
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,347,Martin Center For The Arts,02838,23,32,43,44,142
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,140,"Martin Luther King, Jr. School",02792,69,80,78,72,299
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,105,Middle School # 4,00539,0,229,270,256,755
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,230,Nicolaus Copernicus School,02810,68,0,0,0,68
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,160,"Ollie Culbreth, Jr. School",02796,27,33,34,35,129
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,302,"Patricia M. Noonan School, Ps #26",,49,0,0,0,49
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,280,President Barack Obama Elementary School,02824,35,38,37,39,149
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,300,Rafael Cordero Y Molina,02828,71,46,43,54,214
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,011,Regional Day School,05980,5,1,8,6,20
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,200,Rev. Dr. Ercel F. Webb School,02804,72,0,0,0,72
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,170,"Whitney M. Young, Jr. School",02798,65,41,46,40,192
+17,Hudson,2390,Jersey City Public Schools,3407830,JERSEY CITY,15218974,080,William L Dickinson High School,02780,0,0,0,0,0
+17,Hudson,2410,Kearny,3407890,KEARNY TOWN,775953,070,Franklin Elementary School,02868,109,131,0,0,240
+17,Hudson,2410,Kearny,3407890,KEARNY TOWN,775953,080,Garfield Elementary School,02870,51,46,1,0,98
+17,Hudson,2410,Kearny,3407890,KEARNY TOWN,775953,050,Kearny High School,02866,0,0,0,0,0
+17,Hudson,2410,Kearny,3407890,KEARNY TOWN,775953,090,Lincoln Middle School,02872,0,0,388,375,763
+17,Hudson,2410,Kearny,3407890,KEARNY TOWN,775953,100,Roosevelt Elementary School,02874,60,56,0,0,116
+17,Hudson,2410,Kearny,3407890,KEARNY TOWN,775953,110,Schuyler Elementary School,02876,58,61,0,0,119
+17,Hudson,2410,Kearny,3407890,KEARNY TOWN,775953,120,Washington Elementary School,02878,76,67,0,0,143
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,060,Franklin Elementary School,02882,59,59,53,50,221
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,070,Horace Mann Elementary School,02886,117,133,129,140,519
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,080,John F Kennedy Elementary School,02888,103,101,90,105,399
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,090,Lincoln Elementary School,02890,67,61,60,83,271
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,100,Mckinley Elementary School,02892,28,25,33,37,123
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,050,North Bergen High School,02882,0,0,0,0,0
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,300,Polk Street School,,24,26,21,28,99
+17,Hudson,3610,North Bergen School District,3411460,NORTH BERGEN TOWNSHIP,2157507,110,Robert Fulton Elementary School,02894,124,102,100,131,457
+17,Hudson,4730,Secaucus School District,3414850,SECAUCUS TOWN,130392,065,Clarendon School,02902,82,0,0,0,82
+17,Hudson,4730,Secaucus School District,3414850,SECAUCUS TOWN,130392,070,Huber Street School,02904,73,0,0,0,73
+17,Hudson,4730,Secaucus School District,3414850,SECAUCUS TOWN,130392,050,Secaucus High School,02900,0,0,0,0,0
+17,Hudson,4730,Secaucus School District,3414850,SECAUCUS TOWN,130392,080,Secaucus Middle School,06059,0,170,153,155,478
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,300,Colin Powell Elementary School,,152,0,0,0,152
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,105,Emerson Middle School,00546,0,235,377,387,999
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,145,Eugenio Maria De Hostos Center For Early Childhood Education,00819,0,0,0,0,0
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,120,George Washington Elementary School,02922,162,166,0,0,328
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,090,Hudson Elementary School,,0,0,0,0,0
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,100,Jefferson Elementary School,02918,0,0,0,0,0
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,054,Jose Marti Stem Academy,03074,0,0,0,0,0
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,130,Robert Waters Elementary School,02924,141,154,0,0,295
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,140,Sara M. Gilmore Academy,00143,47,58,59,54,218
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,110,Theodore Roosevelt Elementary School,02920,115,118,0,0,233
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,070,Thomas A Edison Elementary School,02912,133,108,0,0,241
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,055,Union City High School,03059,0,0,0,0,0
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,150,Union Hill Middle School,03073,0,0,430,435,865
+17,Hudson,5240,Union City School District,3416380,UNION CITY,4423022,118,Veterans' Memorial Elementary School,00715,86,0,0,0,86
+17,Hudson,5580,Weehawken Public School District,3417310,WEEHAWKEN TOWNSHIP,202874,070,Daniel Webster School,02930,0,0,0,0,0
+17,Hudson,5580,Weehawken Public School District,3417310,WEEHAWKEN TOWNSHIP,202874,080,Theodore Roosevelt School,02932,90,79,0,0,169
+17,Hudson,5580,Weehawken Public School District,3417310,WEEHAWKEN TOWNSHIP,202874,050,Weehawken High School,02928,0,0,83,103,186
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,080,Albio Sires Elementary School,02946,66,56,0,0,122
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,055,Early Childhood School,00445,0,0,0,0,0
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,100,Harry L Bain,02950,109,87,0,0,196
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,050,Memorial High School,02938,0,0,0,0,0
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,090,Public School Number Five,02948,82,85,0,0,167
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,060,Public School Number One,02940,128,108,0,0,236
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,070,Public School Number Three,02944,46,51,0,0,97
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,065,Public School Number Two,02942,87,95,0,0,182
+17,Hudson,5670,West New York School District,3417580,WEST NEW YORK TOWN,2192381,110,West New York Middle School,00547,0,0,543,544,1087
+19,Hunterdon,1970,Hampton Borough School District,3406600,HAMPTON BOROUGH,13942,050,Hampton Borough School,02996,11,0,0,0,11
+21,Mercer,1245,East Windsor Regional School District,3404320,EAST WINDSOR REGIONAL,293651,055,Ethel Mcknight Elementary School,03056,0,0,0,0,0
+21,Mercer,1245,East Windsor Regional School District,3404320,EAST WINDSOR REGIONAL,293651,060,Grace N. Rogers Elementary School,03058,177,0,0,0,177
+21,Mercer,1245,East Windsor Regional School District,3404320,EAST WINDSOR REGIONAL,293651,050,Hightstown High School,03054,0,0,0,0,0
+21,Mercer,1245,East Windsor Regional School District,3404320,EAST WINDSOR REGIONAL,293651,070,Melvin H. Kreps Middle School,03060,0,404,391,365,1160
+21,Mercer,1245,East Windsor Regional School District,3404320,EAST WINDSOR REGIONAL,293651,075,Perry L. Drew Elementary School,03062,194,0,0,0,194
+21,Mercer,1245,East Windsor Regional School District,3404320,EAST WINDSOR REGIONAL,293651,080,Walter C. Black Elementary School,03064,0,0,0,0,0
+21,Mercer,1430,Ewing Township School District,3404920,EWING TOWNSHIP,326763,050,Ewing High School,03068,0,0,0,1,1
+21,Mercer,1430,Ewing Township School District,3404920,EWING TOWNSHIP,326763,105,Francis Lore Elementary School,03076,82,0,0,0,82
+21,Mercer,1430,Ewing Township School District,3404920,EWING TOWNSHIP,326763,060,Gilmore J Fisher Middle School,03070,0,257,263,269,789
+21,Mercer,1430,Ewing Township School District,3404920,EWING TOWNSHIP,326763,130,Parkway Elementary School,03082,73,0,0,0,73
+21,Mercer,1430,Ewing Township School District,3404920,EWING TOWNSHIP,326763,140,William L Antheil Elementary School,03086,123,0,0,0,123
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,070,Albert E Grice Middle School,03094,0,323,328,340,991
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,085,Alexander Elementary School,03100,44,0,0,0,44
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,080,Emily C. Reynolds Middle School,03096,0,320,315,331,966
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,105,George E. Wilson Elementary School,03130,75,0,0,0,75
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,110,Greenwood Elementary School,03104,50,0,0,0,50
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,050,Hamilton East - Steinert,03090,0,0,0,0,0
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,055,Hamilton North - Nottingham,05933,0,0,0,0,0
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,060,Hamilton West-Watson,03092,0,0,0,0,0
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,150,Kisthardt Elementary School,03106,52,0,0,0,52
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,160,Klockner Elementary School,03108,32,0,0,0,32
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,170,Kuser Elementary School,03110,61,0,0,0,61
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,180,Lalor Elementary School,03112,60,0,0,0,60
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,185,Langtree Elementary School,03114,54,0,0,0,54
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,200,Mcgalliard Elementary School,03116,56,0,0,0,56
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,210,Mercerville Elementary School,03118,63,0,0,0,63
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,220,Morgan Elementary School,03120,50,0,0,0,50
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,083,Richard C Crockett Middle School,06049,0,291,266,277,834
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,225,Robinson Elementary School,03122,66,0,0,0,66
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,240,Sayen Elementary School,03124,49,0,0,0,49
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,245,Sunnybrae Elementary School,03126,45,0,0,0,45
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,250,University Heights Elementary School,03128,35,0,0,0,35
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,260,Yardville Elementary School,03130,44,0,0,0,44
+21,Mercer,1950,Hamilton Township Public School District,3406540,HAMILTON TOWNSHIP,1203359,270,Yardville Heights Elementary School,03132,54,0,0,0,54
+21,Mercer,4255,Princeton Public School District,3413410,PRINCETON REGIONAL,187344,110,Community Park School,03192,46,0,0,0,46
+21,Mercer,4255,Princeton Public School District,3413410,PRINCETON REGIONAL,187344,070,Johnson Park School,00067,69,0,0,0,69
+21,Mercer,4255,Princeton Public School District,3413410,PRINCETON REGIONAL,187344,080,Littlebrook School,06034,86,0,0,0,86
+21,Mercer,4255,Princeton Public School District,3413410,PRINCETON REGIONAL,187344,050,Princeton High School,03182,0,0,0,0,0
+21,Mercer,4255,Princeton Public School District,3413410,PRINCETON REGIONAL,187344,085,Princeton Middle School,03188,0,241,290,263,794
+21,Mercer,4255,Princeton Public School District,3413410,PRINCETON REGIONAL,187344,090,Riverside School,03190,57,0,0,0,57
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,307,Arthur J. Holland Middle School,06144,0,0,282,192,474
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,250,Battle Monument Intermediate School,03232,186,138,0,0,324
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,210,Benjamin C Gregory Elementary School,03222,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,160,Cadwalader Elementary School,03214,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,030,Capital City High School,00449,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,280,Carroll Robbins Elementary School,03242,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,270,Clara Parker Intermediate School,03238,206,161,0,0,367
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,310,Darlene C. Mcknight Elementary,03248,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,170,Dr. Crosby Copeland Jr Elementary,03216,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,305,Dr. Martin Luther King Middle School,06142,0,0,291,359,650
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,190,Franklin Elementary School,03218,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,300,George Washington Elementary School,03246,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,260,Gershom Mott Elementary School,03234,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,100,Grace A Dunn Middle School,03210,0,0,382,321,703
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,200,Grant Intermediate School,03220,208,199,0,0,407
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,301,Hedgepeth Williams Intermediate School,,241,201,0,0,442
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,306,Joseph Stokes Elementary School,06143,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,304,Joyce Kilmer Intermediate School,06141,199,178,0,0,377
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,303,Luis Munoz-Rivera Elementary School,06140,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,265,Patton J. Hill Elementary School,03236,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,080,Paul S. Robeson Elementary School,03206,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,308,Thomas Jefferson Intermediate School,06145,94,117,0,0,211
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,050,Trenton Central High School - Main Campus,03200,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,302,Trenton Central High School-9th Grade Academy,,0,0,0,0,0
+21,Mercer,5210,Trenton Public School District,3416290,TRENTON CITY,6270639,220,William Harrison Elementary School,03224,0,0,0,0,0
+23,Middlesex,0750,Carteret Public School District,3402820,CARTERET BOROUGH,386887,030,Carteret High School,03268,0,0,0,0,0
+23,Middlesex,0750,Carteret Public School District,3402820,CARTERET BOROUGH,386887,300,Carteret Junior High School,06146,0,2,288,280,570
+23,Middlesex,0750,Carteret Public School District,3402820,CARTERET BOROUGH,386887,055,Carteret Middle School,03274,266,274,3,5,548
+23,Middlesex,0750,Carteret Public School District,3402820,CARTERET BOROUGH,386887,050,Columbus Elementary School,03272,0,0,0,0,0
+23,Middlesex,0750,Carteret Public School District,3402820,CARTERET BOROUGH,386887,060,Nathan Hale Elementary School,00451,0,0,0,0,0
+23,Middlesex,0750,Carteret Public School District,3402820,CARTERET BOROUGH,386887,057,Private Nicholas Minue Elementary School,03276,0,0,0,0,0
+23,Middlesex,1140,Dunellen Public School District,3404020,DUNELLEN BOROUGH,67967,040,Dunellen High School,03286,0,0,0,0,0
+23,Middlesex,1140,Dunellen Public School District,3404020,DUNELLEN BOROUGH,67967,050,John P. Faber Elementary School,03288,98,0,0,0,98
+23,Middlesex,1140,Dunellen Public School District,3404020,DUNELLEN BOROUGH,67967,060,Lincoln Middle School,00149,0,110,116,107,333
+23,Middlesex,2150,Highland Park Boro School District,3407170,HIGHLAND PARK BOROUGH,107178,085,Bartle Elementary School,03380,105,0,0,0,105
+23,Middlesex,2150,Highland Park Boro School District,3407170,HIGHLAND PARK BOROUGH,107178,050,Highland Park High School,03372,0,0,0,0,0
+23,Middlesex,2150,Highland Park Boro School District,3407170,HIGHLAND PARK BOROUGH,107178,060,Highland Park Middle School,06118,0,105,117,127,349
+23,Middlesex,2150,Highland Park Boro School District,3407170,HIGHLAND PARK BOROUGH,107178,070,Irving Primary School,03376,0,0,0,0,0
+23,Middlesex,2370,Jamesburg Public School District,3407770,JAMESBURG BOROUGH,59253,075,Grace M. Breckwedel Middle School,03386,0,73,70,74,217
+23,Middlesex,2370,Jamesburg Public School District,3407770,JAMESBURG BOROUGH,59253,080,John F. Kennedy Elementary School,03388,53,0,0,0,53
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,060,A Chester Redshaw School,03456,87,0,0,0,87
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,300,Blanquita B. Valenti Community School,,107,139,162,134,542
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,080,Lincoln Elementary School,03460,36,0,0,0,36
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,090,Livingston Elementary School,03462,29,0,0,0,29
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,100,Lord Stirling Community School,03464,61,0,0,0,61
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,110,Mckinley Community School,03466,48,45,43,37,173
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,020,New Brunswick Adult High School,03523,0,0,0,0,0
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,050,New Brunswick High School,03454,0,0,0,0,0
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,055,New Brunswick Middle School,02936,0,226,229,374,829
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,301,Pathways Middle School,06177,0,130,132,0,262
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,123,Paul Robeson Community School For The Arts,05940,74,49,49,72,244
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,125,Roosevelt Elementary School,03472,122,0,0,0,122
+23,Middlesex,3530,New Brunswick School District,3411220,NEW BRUNSWICK CITY,1170159,140,Woodrow Wilson Elementary School,03476,31,30,45,52,158
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,055,Arthur M. Judd,03482,0,0,0,0,0
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,060,John Adams,03484,0,0,0,0,0
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,065,Linwood School,03486,394,367,2,0,763
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,070,Livingston Park,03488,0,0,0,0,0
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,040,North Brunswick Township High School,03480,0,0,0,0,0
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,301,North Brunswick Twp Early Childhood Center,03537,0,0,0,0,0
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,300,North Brunswick Twp. Middle School,03511,0,0,370,384,754
+23,Middlesex,3620,North Brunswick Township School District,3411490,NORTH BRUNSWICK TOWNSHIP,331991,090,Parsons,03490,0,0,0,0,0
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,070,Anthony V. Ceres Elementary School,03534,102,0,0,0,102
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,300,Dual Language School,,139,115,0,0,254
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,080,Edmund Hmieleski Early Childhood Center,02998,0,0,0,0,0
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,065,Edward J. Patten Elementary School,00152,108,0,0,0,108
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,130,Herbert N. Richardson 21st Century School,03540,127,0,0,0,127
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,075,Ignacio Cruz Early Childhood Center,00551,0,0,0,0,0
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,145,James J. Flynn Elementary School,03544,129,0,0,0,129
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,050,Perth Amboy High School,03530,0,0,0,0,0
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,200,Robert N. Wilentz Elementary School,00404,109,0,0,0,109
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,301,Rose M. Lopez Elementary School,03467,0,0,0,0,0
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,150,Samuel E. Shull Middle School,03548,0,293,317,331,941
+23,Middlesex,4090,Perth Amboy Public School District,3412930,PERTH AMBOY CITY,2027820,140,William C. Mcginnis Middle School,03542,0,292,361,331,984
+23,Middlesex,4830,South Amboy School District,3415120,SOUTH AMBOY CITY,97593,060,South Amboy Elementary,03604,83,0,0,0,83
+23,Middlesex,4830,South Amboy School District,3415120,SOUTH AMBOY CITY,97593,030,South Amboy Middle/High School,00154,0,105,104,75,284
+23,Middlesex,4920,South River Public School District,3415390,SOUTH RIVER BOROUGH,143252,300,South River Early Learning Center,06178,0,0,0,0,0
+23,Middlesex,4920,South River Public School District,3415390,SOUTH RIVER BOROUGH,143252,065,South River Elementary School,00236,148,0,0,0,148
+23,Middlesex,4920,South River Public School District,3415390,SOUTH RIVER BOROUGH,143252,050,South River High School,03648,0,0,0,0,0
+23,Middlesex,4920,South River Public School District,3415390,SOUTH RIVER BOROUGH,143252,055,South River Middle School,03650,0,186,170,168,524
+23,Middlesex,4920,South River Public School District,3415390,SOUTH RIVER BOROUGH,143252,070,South River Primary School,00548,0,0,0,0,0
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,045,Avenel Middle School,05972,0,227,213,189,629
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,100,Avenel Street Elementary School,03686,87,0,0,0,87
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,120,Claremont Avenue Elementary School,03690,46,0,1,0,47
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,020,Colonia High School,03668,0,0,0,0,0
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,060,Colonia Middle School,03678,0,196,212,220,628
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,070,Fords Middle School,03680,0,218,214,213,645
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,160,Indiana Avenue Elementary School,03698,110,0,0,0,110
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,080,Iselin Middle School,03682,0,285,254,255,794
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,040,John F. Kennedy Memorial High School,03670,0,0,0,0,0
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,180,Kennedy Park Elementary School,03702,0,0,0,0,0
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,200,Lafayette Estates Elementary School,03706,137,0,0,0,137
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,210,Lynn Crest Elementary School,03708,36,0,0,0,36
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,150,Matthew Jago Elementary School,03694,62,0,0,0,62
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,220,Mawbey Street Elementary School,03710,58,0,0,0,58
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,230,Menlo Park Terrace Elementary School,03712,77,0,0,0,77
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,240,Oak Ridge Heights Elementary School,03714,34,0,0,0,34
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,402,Oak Tree Road Elementary School,,70,0,0,0,70
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,260,Pennsylvania Avenue Elementary School,03718,45,0,0,0,45
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,275,Port Reading Avenue Elementary School,03720,54,0,0,0,54
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,110,Robert Mascenik Elementary School,03688,38,0,0,0,38
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,280,Ross Street Elementary School,03722,114,0,1,0,115
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,320,Woodbine Avenue Elementary School,03726,63,0,0,0,63
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,050,Woodbridge High School,03672,0,0,0,0,0
+23,Middlesex,5850,Woodbridge Township School District,3418120,WOODBRIDGE TOWNSHIP,864072,090,Woodbridge Middle School,03684,0,148,167,198,513
+25,Monmouth,0100,Asbury Park School District,3400930,ASBURY PARK CITY,1022940,010,Asbury Park High School,03732,0,0,0,0,0
+25,Monmouth,0100,Asbury Park School District,3400930,ASBURY PARK CITY,1022940,040,Bradley Elementary School,03740,84,86,0,0,170
+25,Monmouth,0100,Asbury Park School District,3400930,ASBURY PARK CITY,1022940,070,"Dr. Martin Luther King, Jr. Middle School",03742,0,0,102,93,195
+25,Monmouth,0100,Asbury Park School District,3400930,ASBURY PARK CITY,1022940,100,Thurgood Marshall Elementary School,00157,0,0,0,0,0
+25,Monmouth,0270,Belmar Elementary School District,3401410,BELMAR BOROUGH,61867,020,Belmar Elementary,03750,35,30,39,42,146
+25,Monmouth,0500,Bradley Beach School District,3402130,BRADLEY BEACH BOROUGH,53153,020,Bradley Beach Elementary School,03752,14,23,19,15,71
+25,Monmouth,1000,Deal Boro School District,3403630,DEAL BOROUGH,12199,040,Deal Elementary School,03764,20,17,18,15,70
+25,Monmouth,1260,Eatontown Public School District,3404410,EATONTOWN BOROUGH,112406,060,Margaret L Vetter,03768,94,3,1,0,98
+25,Monmouth,1260,Eatontown Public School District,3404410,EATONTOWN BOROUGH,112406,080,Meadowbrook,03772,0,0,0,0,0
+25,Monmouth,1260,Eatontown Public School District,3404410,EATONTOWN BOROUGH,112406,070,Memorial Middle School,03770,0,99,84,87,270
+25,Monmouth,1260,Eatontown Public School District,3404410,EATONTOWN BOROUGH,112406,110,Woodmere,03774,0,0,0,0,0
+25,Monmouth,1490,Farmingdale Public School District,3405130,FARMINGDALE BOROUGH,15685,050,Farmingdale Elementary,03782,17,14,16,13,60
+25,Monmouth,1640,Freehold Borough School District,3405580,FREEHOLD BOROUGH,165560,060,Freehold Intermediate School,03790,0,162,165,171,498
+25,Monmouth,1640,Freehold Borough School District,3405580,FREEHOLD BOROUGH,165560,040,Freehold Learning Center,03788,0,0,0,0,0
+25,Monmouth,1640,Freehold Borough School District,3405580,FREEHOLD BOROUGH,165560,070,Park Avenue Elementary School,03792,148,0,0,0,148
+25,Monmouth,2400,Keansburg School District,3407860,KEANSBURG BOROUGH,326558,050,Joseph C. Caruso School,03884,119,0,0,0,119
+25,Monmouth,2400,Keansburg School District,3407860,KEANSBURG BOROUGH,326558,030,Joseph R. Bolger Middle School,00027,1,109,108,101,319
+25,Monmouth,2400,Keansburg School District,3407860,KEANSBURG BOROUGH,326558,040,Keansburg Early Learning Center,03882,0,0,0,0,0
+25,Monmouth,2400,Keansburg School District,3407860,KEANSBURG BOROUGH,326558,010,Keansburg High School,03880,0,0,0,0,0
+25,Monmouth,2430,Keyport School District,3407950,KEYPORT BOROUGH,91494,060,Keyport Central School,03890,54,51,69,54,228
+25,Monmouth,2430,Keyport School District,3407950,KEYPORT BOROUGH,91494,050,Keyport High School,03888,0,0,0,0,0
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,065,A A Anastasia Elementary School,03908,112,0,0,0,112
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,300,George L Catrambone,,150,0,0,0,150
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,110,Gregory Elementary School,03916,119,0,0,0,119
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,085,Joseph M. Ferraina Early Childhood Learning Center,00333,0,0,0,0,0
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,120,Lenna W. Conrow Elementary School,03918,0,0,0,0,0
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,050,Long Branch High School,03904,0,0,0,2,2
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,060,Long Branch Middle School,03906,0,376,365,401,1142
+25,Monmouth,2770,Long Branch Public School District,3408940,LONG BRANCH CITY,822619,080,Morris Avenue Elementry School,03912,0,0,0,0,0
+25,Monmouth,2930,Manasquan School District,3409420,MANASQUAN BOROUGH,59253,060,Manasquan Elementary School,03942,43,55,41,62,201
+25,Monmouth,2930,Manasquan School District,3409420,MANASQUAN BOROUGH,59253,050,Manasquan High School,03940,0,0,0,0,0
+25,Monmouth,3040,Matawan-Aberdeen Regional School District,3409750,MATAWAN-ABERDEEN REGIONAL,236141,040,Cambridge Park Elementary School,00723,0,0,0,0,0
+25,Monmouth,3040,Matawan-Aberdeen Regional School District,3409750,MATAWAN-ABERDEEN REGIONAL,236141,060,Cliffwood Elementary School,03968,0,0,0,0,0
+25,Monmouth,3040,Matawan-Aberdeen Regional School District,3409750,MATAWAN-ABERDEEN REGIONAL,236141,065,Lloyd Road Elementary School,03960,261,0,0,0,261
+25,Monmouth,3040,Matawan-Aberdeen Regional School District,3409750,MATAWAN-ABERDEEN REGIONAL,236141,050,Matawan Regional High School,03958,0,0,0,0,0
+25,Monmouth,3040,Matawan-Aberdeen Regional School District,3409750,MATAWAN-ABERDEEN REGIONAL,236141,053,Matawan-Aberdeen Middle School,03962,0,273,271,291,835
+25,Monmouth,3040,Matawan-Aberdeen Regional School District,3409750,MATAWAN-ABERDEEN REGIONAL,236141,075,Ravine Drive Elementary School,03970,0,0,0,0,0
+25,Monmouth,3040,Matawan-Aberdeen Regional School District,3409750,MATAWAN-ABERDEEN REGIONAL,236141,080,Strathmore Elementary School,03972,0,0,0,0,0
+25,Monmouth,3270,Monmouth Regional High School,3410440,MONMOUTH REGIONAL,63610,050,Monmouth Regional High School,04026,0,0,0,0,0
+25,Monmouth,3500,Neptune City School District,3411130,NEPTUNE CITY,85394,060,Woodrow Wilson,04028,20,32,14,32,98
+25,Monmouth,3510,Neptune Township School District,3411160,NEPTUNE TOWNSHIP,538505,061,Gables Elementary School,04040,36,0,0,0,36
+25,Monmouth,3510,Neptune Township School District,3411160,NEPTUNE TOWNSHIP,538505,063,Green Grove Elementary School,04042,32,0,0,0,32
+25,Monmouth,3510,Neptune Township School District,3411160,NEPTUNE TOWNSHIP,538505,080,Midtown Community Elementary School,04048,61,0,0,0,61
+25,Monmouth,3510,Neptune Township School District,3411160,NEPTUNE TOWNSHIP,538505,050,Neptune High School,04032,0,0,0,0,0
+25,Monmouth,3510,Neptune Township School District,3411160,NEPTUNE TOWNSHIP,538505,055,Neptune Middle School,04036,0,206,199,190,595
+25,Monmouth,3510,Neptune Township School District,3411160,NEPTUNE TOWNSHIP,538505,090,Shark River Hills Elementary School,04050,17,0,0,0,17
+25,Monmouth,3510,Neptune Township School District,3411160,NEPTUNE TOWNSHIP,538505,100,Summerfield Elementary School,04052,47,0,0,0,47
+25,Monmouth,4360,Red Bank Borough Public School District,3413740,RED BANK BOROUGH,134191,060,Red Bank Middle School,04078,115,121,123,124,483
+25,Monmouth,4360,Red Bank Borough Public School District,3413740,RED BANK BOROUGH,134191,075,Red Bank Primary School,04080,0,0,0,0,0
+25,Monmouth,4365,Red Bank Regional School District,3413750,RED BANK REGIONAL,52282,050,Red Bank Regional High School,04084,0,0,0,0,0
+25,Monmouth,4690,Sea Girt Borough School District,3414730,SEA GIRT BOROUGH,18299,050,Sea Girt Elementary School,04098,18,16,19,17,70
+25,Monmouth,4990,Spring Lake Heights School District,3415600,SPRING LAKE HEIGHTS BOROUGH,47054,050,Spring Lake Heights Elementary School,04108,34,41,29,30,134
+25,Monmouth,3810,Township Of Ocean School District,3412060,OCEAN TOWNSHIP,324149,060,Ocean Township Elementary School,04064,0,0,0,0,0
+25,Monmouth,3810,Township Of Ocean School District,3412060,OCEAN TOWNSHIP,324149,030,Ocean Township High School,04058,0,0,0,0,0
+25,Monmouth,3810,Township Of Ocean School District,3412060,OCEAN TOWNSHIP,324149,040,Township Of Ocean Intermediate School,04060,230,214,221,224,889
+25,Monmouth,3810,Township Of Ocean School District,3412060,OCEAN TOWNSHIP,324149,070,Wanamassa Elementary School,04066,0,0,0,0,0
+25,Monmouth,3810,Township Of Ocean School District,3412060,OCEAN TOWNSHIP,324149,080,Wayside Elementary School,04068,0,0,0,0,0
+25,Monmouth,5230,Union Beach Public School District,3416350,UNION BEACH,98465,050,Memorial School,04120,53,56,69,63,241
+25,Monmouth,5640,West Long Branch School District,3417490,WEST LONG BRANCH BOROUGH,53153,080,Betty Mcelmon Elementary School,06107,0,0,0,0,0
+25,Monmouth,5640,West Long Branch School District,3417490,WEST LONG BRANCH BOROUGH,53153,050,Frank Antonides School,04148,57,60,62,41,220
+27,Morris,0450,Boonton Town Public School District,3401950,BOONTON TOWN,87137,020,Boonton High School,04154,0,0,0,0,0
+27,Morris,0450,Boonton Town Public School District,3401950,BOONTON TOWN,87137,030,John Hill School,04156,82,90,87,88,347
+27,Morris,0450,Boonton Town Public School District,3401950,BOONTON TOWN,87137,040,School Street School,04158,0,0,0,0,0
+27,Morris,1110,Dover Public School District,3403930,DOVER TOWN,318921,050,Academy Street Elementary School,04214,62,60,0,0,122
+27,Morris,1110,Dover Public School District,3403930,DOVER TOWN,318921,040,Dover High School,04212,0,0,0,0,0
+27,Morris,1110,Dover Public School District,3403930,DOVER TOWN,318921,065,Dover Middle School,00005,0,0,255,226,481
+27,Morris,1110,Dover Public School District,3403930,DOVER TOWN,318921,060,East Dover Elementary School,04216,60,70,0,0,130
+27,Morris,1110,Dover Public School District,3403930,DOVER TOWN,318921,070,North Dover Elementary School,04220,110,96,0,0,206
+27,Morris,3240,Mine Hill Township School District,3410350,MINE HILL TOWNSHIP,33983,030,Canfield Avenue School,04326,39,51,0,0,90
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,060,Alexander Hamilton,04368,87,0,0,0,87
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,065,Alfred Vail School,04370,0,0,0,0,0
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,075,Frelinghuysen Middle School,04372,0,363,327,388,1078
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,090,Hillcrest School,04378,0,0,0,0,0
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,085,Lafayette Learning Center,04376,0,0,0,0,0
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,050,Morristown High School,04366,0,0,0,0,0
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,100,Normandy Park School,00337,56,0,0,0,56
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,105,Sussex Avenue School,04384,104,0,0,0,104
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,110,Thomas Jefferson School,04386,91,0,0,0,91
+27,Morris,3385,Morris School District,3410810,MORRIS SCHOOL DISTRICT,299751,115,Woodland School,04388,0,0,0,0,0
+27,Morris,3520,Netcong School District,3411190,NETCONG BOROUGH,17427,060,Netcong Elementary School,04426,29,35,31,27,122
+27,Morris,4440,Riverdale School District,3413980,RIVERDALE BOROUGH,20913,050,Riverdale School,04498,29,35,32,31,127
+27,Morris,5770,Wharton Borough School District,3417880,WHARTON BOROUGH,81909,030,Alfred C. Mackinnon Middle School,04558,0,72,95,98,265
+27,Morris,5770,Wharton Borough School District,3417880,WHARTON BOROUGH,81909,040,Marie V. Duffy Elementary School,04560,69,0,0,0,69
+29,Ocean,0185,Barnegat Township School District,3416470,BARNEGAT TOWNSHIP,313692,030,Barnegat High School,00557,0,0,0,0,0
+29,Ocean,0185,Barnegat Township School District,3416470,BARNEGAT TOWNSHIP,313692,015,Cecil S. Collins Elementary,05947,0,0,0,0,0
+29,Ocean,0185,Barnegat Township School District,3416470,BARNEGAT TOWNSHIP,313692,080,Joseph T. Donahue Elementary School,03007,0,0,0,0,0
+29,Ocean,0185,Barnegat Township School District,3416470,BARNEGAT TOWNSHIP,313692,010,Lillian M. Dunfee Elementary,04564,0,0,0,0,0
+29,Ocean,0185,Barnegat Township School District,3416470,BARNEGAT TOWNSHIP,313692,070,Robert L. Horbelt Elementary School,00461,255,244,0,0,499
+29,Ocean,0185,Barnegat Township School District,3416470,BARNEGAT TOWNSHIP,313692,050,Russell O. Brackman Middle School,06074,5,8,249,260,522
+29,Ocean,0210,Bay Head Borough School District,3401230,BAY HEAD BOROUGH,8714,020,Bay Head Elementary,04568,11,13,23,17,64
+29,Ocean,0230,Beach Haven School District,3401290,BEACH HAVEN BOROUGH,10456,020,Beach Haven School,04570,11,8,0,0,19
+29,Ocean,0320,Berkeley Township School District,3401560,BERKELEY TOWNSHIP,155975,020,Bayville Elementary School,04574,0,0,0,0,0
+29,Ocean,0320,Berkeley Township School District,3401560,BERKELEY TOWNSHIP,155975,025,Berkeley Township Elementary School,06125,305,289,0,0,594
+29,Ocean,0320,Berkeley Township School District,3401560,BERKELEY TOWNSHIP,155975,030,Clara B. Worth Elementary School,04576,0,0,0,0,0
+29,Ocean,0320,Berkeley Township School District,3401560,BERKELEY TOWNSHIP,155975,040,H & M Potter School,04578,0,0,0,0,0
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,020,Brick Township High School,04582,0,0,0,0,0
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,025,Brick Township Memorial High School,05896,0,0,0,0,0
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,030,Drum Point Road Elementary School,04584,82,0,0,0,82
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,035,Emma Havens Young Elementary School,04586,127,0,0,0,127
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,040,Herbertsville Early Childhood Development Center,04588,0,0,0,0,0
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,043,Lake Riviera Middle School,04590,0,307,291,295,893
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,045,Lanes Mill Elementary School,04592,103,0,0,0,103
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,060,Midstreams Elementary School,04596,91,1,0,0,92
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,070,Osbornville Elementary School,04598,60,0,0,0,60
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,080,Veterans Memorial Elementary School,04600,110,0,0,0,110
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,090,Veterans Memorial Middle School,04602,0,267,297,301,865
+29,Ocean,0530,Brick Township Public School District,3402220,BRICK TOWNSHIP,820393,027,Warren H. Wolf Early Childhood Development Center,00166,0,0,0,0,0
+29,Ocean,0770,Central Regional School District,3402910,CENTRAL REGIONAL,182116,030,Central Regional High School,04604,0,0,0,0,0
+29,Ocean,0770,Central Regional School District,3402910,CENTRAL REGIONAL,182116,050,Central Regional Middle School,05928,0,0,329,351,680
+29,Ocean,1150,Eagleswood Township School District,3404050,EAGLESWOOD TOWNSHIP,14813,020,Eagleswood Elementary School,04606,12,18,0,0,30
+29,Ocean,2350,Island Heights School District,3407710,ISLAND HEIGHTS BOROUGH,12199,050,Island Heights Elementary School,04608,19,13,0,0,32
+29,Ocean,2480,Lacey Township School District,3408100,LACEY TOWNSHIP,297136,040,Cedar Creek Elementary School,06050,82,0,0,0,82
+29,Ocean,2480,Lacey Township School District,3408100,LACEY TOWNSHIP,297136,050,Forked River Elementary School,04628,115,0,0,0,115
+29,Ocean,2480,Lacey Township School District,3408100,LACEY TOWNSHIP,297136,020,Lacey Township High School,05935,0,0,0,0,0
+29,Ocean,2480,Lacey Township School District,3408100,LACEY TOWNSHIP,297136,053,Lacey Township Middle School,00242,3,261,281,277,822
+29,Ocean,2480,Lacey Township School District,3408100,LACEY TOWNSHIP,297136,060,Lanoka Harbor Elementary School,04630,109,0,0,0,109
+29,Ocean,2480,Lacey Township School District,3408100,LACEY TOWNSHIP,297136,055,Mill Pond Elementary School,05908,0,0,0,0,0
+29,Ocean,2500,Lakehurst School District,3408160,LAKEHURST BOROUGH,60996,050,Lakehurst Elementary School,04632,34,34,40,28,136
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,070,Clifton Ave Grade School,04638,87,87,0,0,174
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,080,Ella G Clarke Elementary School,,69,95,0,0,164
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,300,Lakewood Early Childhood Center,,0,0,0,0,0
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,050,Lakewood High School,04636,0,0,0,0,0
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,083,Lakewood Middle School,04642,0,0,281,293,574
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,084,Oak Street Elem School,05981,119,115,0,0,234
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,301,Piner Elementary School,,0,0,0,0,0
+29,Ocean,2520,Lakewood Township School District,3408220,LAKEWOOD TOWNSHIP,6205811,090,Spruce Street Elementary School,04646,0,0,0,0,0
+29,Ocean,2550,Lavallette Borough School District,3408310,LAVALLETTE BOROUGH,33983,050,Lavallette Elementary School,04648,13,12,12,13,50
+29,Ocean,2690,Little Egg Harbor Township School District,3408700,LITTLE EGG HARBOR TOWNSHIP,200415,030,Frog Pond Elementary School,06051,183,176,0,0,359
+29,Ocean,2690,Little Egg Harbor Township School District,3408700,LITTLE EGG HARBOR TOWNSHIP,200415,050,George J. Mitchell Elementary School,04650,0,0,0,0,0
+29,Ocean,2690,Little Egg Harbor Township School District,3408700,LITTLE EGG HARBOR TOWNSHIP,200415,300,Robert C. Wood Sr Early Childhood Center,,0,0,0,0,0
+29,Ocean,2760,Long Beach Island School District,3408910,LONG BEACH ISLAND,63082,020,Ethel A. Jacobsen Elementary School,04654,0,0,0,0,0
+29,Ocean,2760,Long Beach Island School District,3408910,LONG BEACH ISLAND,63082,050,Long Beach Island Grade School,,20,25,0,0,45
+29,Ocean,2940,Manchester Township School District,3409450,MANCHESTER TOWNSHIP,226556,008,Manchester Regional Day School,05983,2,1,2,3,8
+29,Ocean,2940,Manchester Township School District,3409450,MANCHESTER TOWNSHIP,226556,043,Manchester Township Elementary School,00031,93,0,0,0,93
+29,Ocean,2940,Manchester Township School District,3409450,MANCHESTER TOWNSHIP,226556,040,Manchester Township High School,04660,0,0,0,0,0
+29,Ocean,2940,Manchester Township School District,3409450,MANCHESTER TOWNSHIP,226556,045,Manchester Township Middle School,05967,0,180,215,191,586
+29,Ocean,2940,Manchester Township School District,3409450,MANCHESTER TOWNSHIP,226556,050,Ridgeway Elementary School,04662,69,0,0,0,69
+29,Ocean,2940,Manchester Township School District,3409450,MANCHESTER TOWNSHIP,226556,060,Whiting Elementary School,04664,40,0,0,0,40
+29,Ocean,3800,Ocean Gate School District,3412030,OCEAN GATE BOROUGH,32241,050,Ocean Gate Elementary School,04678,14,20,0,0,34
+29,Ocean,3820,Ocean Township School District,3412090,OCEAN TOWNSHIP,142904,030,Frederic A. Priff Elementary School,04682,56,66,0,0,122
+29,Ocean,3820,Ocean Township School District,3412090,OCEAN TOWNSHIP,142904,050,Waretown Elementary School,04684,0,0,0,0,0
+29,Ocean,4105,Pinelands Regional School District,3413000,PINELANDS REGIONAL,140290,050,Pinelands Regional High School,05917,0,0,0,0,0
+29,Ocean,4105,Pinelands Regional School District,3413000,PINELANDS REGIONAL,140290,060,Pinelands Regional Jr. High School,05917,0,0,243,257,500
+29,Ocean,4190,Plumsted Township School District,3413230,PLUMSTED TOWNSHIP,95850,050,Dr. Gerald H. Woehr Elementary School,04688,89,85,0,0,174
+29,Ocean,4190,Plumsted Township School District,3413230,PLUMSTED TOWNSHIP,95850,010,New Egypt High School,00341,0,0,84,92,176
+29,Ocean,4190,Plumsted Township School District,3413230,PLUMSTED TOWNSHIP,95850,040,New Egypt Primary School,00560,0,0,0,0,0
+29,Ocean,4220,Point Pleasant Beach School District,3413320,POINT PLEASANT BEACH BOROUGH,59253,060,G. Harold Antrim Elementary School,04704,36,38,33,33,140
+29,Ocean,4220,Point Pleasant Beach School District,3413320,POINT PLEASANT BEACH BOROUGH,59253,050,Point Pleasant Beach High School,04702,0,0,0,0,0
+29,Ocean,4710,Seaside Heights School District,3414790,SEASIDE HEIGHTS BOROUGH,84188,050,Hugh J. Boyd Jr. Elementary School,04706,24,17,0,0,41
+29,Ocean,4950,Southern Regional School District,3415480,SOUTHERN REGIONAL,127220,050,Southern Regional High School,04710,0,0,0,0,0
+29,Ocean,4950,Southern Regional School District,3415480,SOUTHERN REGIONAL,127220,060,Southern Regional Middle School,05944,0,0,429,436,865
+29,Ocean,5020,Stafford Township School District,3415690,STAFFORD TOWNSHIP,144647,060,Mckinley Avenue Elementary School,04718,3,0,0,0,3
+29,Ocean,5020,Stafford Township School District,3415690,STAFFORD TOWNSHIP,144647,065,Ocean Acres Elementary School,00343,0,0,0,0,0
+29,Ocean,5020,Stafford Township School District,3415690,STAFFORD TOWNSHIP,144647,050,Oxycocus Elementary School,04716,0,0,0,0,0
+29,Ocean,5020,Stafford Township School District,3415690,STAFFORD TOWNSHIP,144647,075,Ronald L. Meinders Primary Learning Center,00796,0,0,0,0,0
+29,Ocean,5020,Stafford Township School District,3415690,STAFFORD TOWNSHIP,144647,070,Stafford Intermediate School,06073,323,334,0,0,657
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,064,Beachwood Elementary School,06037,69,0,0,0,69
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,065,Cedar Grove Elementary School,04730,151,0,0,0,151
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,070,East Dover Elementary School,04732,102,0,0,0,102
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,075,Hooper Avenue Elementary School,04734,132,0,0,0,132
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,067,Joseph A. Citta Elementary School,00345,85,0,0,0,85
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,080,North Dover Elementary School,04736,65,0,0,0,65
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,090,Pine Beach Elementary School,04738,55,0,0,0,55
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,095,Silver Bay Elementary School,04740,76,0,0,0,76
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,100,South Toms River Elementary School,04742,69,0,0,0,69
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,030,Toms River High School East,05919,0,0,0,0,0
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,040,Toms River High School North,04722,0,0,0,0,0
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,050,Toms River High School South,04724,0,0,0,0,0
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,060,Toms River Intermediate School East,04726,0,407,412,452,1271
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,063,Toms River Intermediate School North,04728,0,326,308,336,970
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,061,Toms River Intermediate School South,00555,0,322,358,364,1044
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,107,Walnut Street Elementary School,04744,129,0,0,0,129
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,110,Washington Street Elementary School,04746,52,0,0,0,52
+29,Ocean,5190,Toms River Regional School District,3416230,TOMS RIVER REGIONAL,1834665,120,West Dover Elementary School,04748,59,0,0,0,59
+29,Ocean,5220,Tuckerton Borough School District,3416320,TUCKERTON BOROUGH,53153,050,Tuckerton Elementary School,04750,40,38,0,0,78
+31,Passaic,0420,Bloomingdale School District,3401860,BLOOMINGDALE BOROUGH,54896,020,Martha B. Day Elementary School,04754,0,0,0,0,0
+31,Passaic,0420,Bloomingdale School District,3401860,BLOOMINGDALE BOROUGH,54896,030,Samuel R. Donald Elementary School,04756,0,0,0,0,0
+31,Passaic,0420,Bloomingdale School District,3401860,BLOOMINGDALE BOROUGH,54896,050,Walter T. Bergen Middle School,04758,70,47,62,59,238
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,035,Christopher Columbus Middle School,04764,0,337,348,407,1092
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,302,Clifton Early Learner Academies - Allwood,06147,0,0,0,0,0
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,301,Clifton Early Learner Academies - Brighton,,0,0,0,0,0
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,030,Clifton High School,04762,0,0,0,0,0
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,080,School #1,04768,44,0,0,0,44
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,160,School #11,04782,64,0,0,0,64
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,170,School #12,04784,89,0,0,0,89
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,180,School #13,04786,67,0,0,0,67
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,190,School #14,04788,59,0,0,0,59
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,200,School #15,04790,45,0,0,0,45
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,210,School #16,04792,38,0,0,0,38
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,230,School #17,06132,83,0,0,0,83
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,090,School #2,04770,61,0,0,0,61
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,100,School #3,04772,38,0,0,0,38
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,110,School #4,04774,25,0,0,0,25
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,120,School #5,04776,68,0,0,0,68
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,140,School #8,04778,17,0,0,0,17
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,150,School #9,04780,48,0,0,0,48
+31,Passaic,0900,Clifton Public School District,3403300,CLIFTON CITY,1838586,070,Woodrow Wilson Middle School,04766,0,426,432,397,1255
+31,Passaic,1920,Haledon Public School District,3406450,HALEDON BOROUGH,196010,015,Haledon Public School,05904,115,106,87,119,427
+31,Passaic,2100,Hawthorne Public School District,3406990,HAWTHORNE BOROUGH,162946,050,Hawthorne High School,04806,0,0,0,0,0
+31,Passaic,2100,Hawthorne Public School District,3406990,HAWTHORNE BOROUGH,162946,070,Lincoln Middle School,04810,0,196,162,164,522
+31,Passaic,2100,Hawthorne Public School District,3406990,HAWTHORNE BOROUGH,162946,080,Roosevelt Elementary School,04812,83,0,0,0,83
+31,Passaic,2100,Hawthorne Public School District,3406990,HAWTHORNE BOROUGH,162946,090,Thomas Jefferson Elementary School,04814,40,0,0,0,40
+31,Passaic,2100,Hawthorne Public School District,3406990,HAWTHORNE BOROUGH,162946,100,Washington Elementary School,04816,45,0,0,0,45
+31,Passaic,2700,Little Falls Township Public School District,3408730,LITTLE FALLS TOWNSHIP,53153,050,Little Falls Township Public School # 1,04822,100,85,111,96,392
+31,Passaic,2700,Little Falls Township Public School District,3408730,LITTLE FALLS TOWNSHIP,53153,060,Little Falls Township Public School # 2,04824,0,0,0,0,0
+31,Passaic,2700,Little Falls Township Public School District,3408730,LITTLE FALLS TOWNSHIP,53153,070,Little Falls Township Public School # 3,00525,0,0,0,0,0
+31,Passaic,3640,North Haledon School District,3411550,NORTH HALEDON BOROUGH,41826,050,High Mountain School,04830,71,58,64,66,259
+31,Passaic,3640,North Haledon School District,3411550,NORTH HALEDON BOROUGH,41826,060,Memorial Elementary School,04832,0,1,0,0,1
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,304,Abraham Lincoln School Number 24,03541,0,0,0,0,0
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,200,Daniel F. Ryan Elementary School No. 19,03035,76,80,55,76,287
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,305,Ellen Ochoa School Number 22,06148,190,201,0,0,391
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,307,Mahatma Gandhi School Number 25,06150,0,0,0,0,0
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,090,Mario Drago School No. 3,04840,66,64,63,55,248
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,100,"Martin Luther King, Jr. School No. 6",04844,88,61,65,49,263
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,306,Muhammad Ali School Number 23,06149,0,1,220,222,443
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,301,Passaic Academy For Science And Engineering,,0,47,74,57,178
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,300,Passaic Gifted And Talented Academy School No. 20,,127,100,105,94,426
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,050,Passaic High School No. 12,04836,0,0,0,0,0
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,302,Passaic Preparatory Academy,,0,39,66,86,191
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,110,Sallie D. Gamble School No. 7,04846,0,0,0,0,0
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,303,Sonia Sotomayor School #21,,47,45,59,55,206
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,130,Theodore Roosevelt School No. 10,04852,69,56,0,0,125
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,080,Thomas Jefferson School No. 1,04838,49,34,35,41,159
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,170,Vincent Capuana School No. 15,00347,0,0,0,0,0
+31,Passaic,3970,Passaic City School District,3412540,PASSAIC CITY,5398981,140,William B. Cruise Memorial School No. 11,04854,77,71,105,103,356
+31,Passaic,3980,Passaic County Manchester Regional High School District,3412600,PASSAIC CO MANCHESTER REG,126348,010,Passaic County-Manchester Regional High School,04856,0,0,0,0,0
+31,Passaic,3990,Passaic Valley Regional High School District,3412570,PASSAIC VALLEY REGIONAL,77552,050,Passaic Valley Regional High School,04858,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,043,Alexander Hamilton Academy,00353,46,50,37,44,177
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,006,Alternative High School,,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,302,Anna Iandoli Early Learning Center,03473,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,130,Charles J. Riley/ School 9,04890,80,79,77,81,317
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,045,Dale Avenue,04872,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,313,Dr. Hani Awadallah School,,71,66,76,82,295
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,312,"Dr. Martin Luther King, Jr. Educational Complex",05916,46,49,46,64,205
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,040,Eastside High School,04866,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,047,Edward W. Kilpatrick,04872,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,035,International High School,00809,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,307,John F. Kennedy High School,03171,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,301,Joseph A. Taub School,03263,0,285,336,355,976
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,316,New Roberto Clemente,03003,0,128,158,187,473
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,314,Newcomers High School,06151,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,325,Norman S. Weir,05942,31,49,30,41,151
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,005,Paterson P-Tech High School,03109,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,004,Paterson Steam High School,03107,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,080,"Rev. Dr. Frank Napier, Jr. School",04880,52,59,76,71,258
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,315,Roberto Clemente,04926,36,0,0,0,36
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,020,Rosa L. Parks School Of Fine And Performing Arts,05998,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,050,School 1,06099,27,0,0,0,27
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,140,School 10,04892,58,46,54,42,200
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,160,School 12,04896,45,69,56,61,231
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,170,School 13,04898,70,45,51,55,221
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,190,School 15,04902,111,0,0,0,111
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,309,School 16,,100,90,95,93,378
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,220,School 18,04908,71,86,78,75,310
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,230,School 19,04910,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,060,School 2,04876,54,59,54,57,224
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,240,School 20,04912,42,49,38,40,169
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,250,School 21,04914,79,81,78,80,318
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,270,School 24,04916,77,69,74,78,298
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,280,School 25,04918,54,58,53,55,220
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,290,School 26,04920,52,38,56,45,191
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,300,School 27,04922,130,0,0,0,130
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,310,School 28,04924,32,36,47,35,150
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,070,School 3,,20,27,20,21,88
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,090,School 5,04882,116,0,0,0,116
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,110,School 7,04886,50,0,0,0,50
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,120,School 8,04888,56,35,47,52,190
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,100,Senator Frank Lautenberg School,04884,94,66,73,63,296
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,025,Students Transitioning And Achieving Real Success,02929,0,0,0,0,0
+31,Passaic,4010,Paterson Public School District,3412690,PATERSON CITY,14047012,303,Young Men'S Academy,,10,8,14,6,38
+31,Passaic,4230,Pompton Lakes School District,3413350,POMPTON LAKES BOROUGH,97593,055,Lakeside School,04932,0,109,128,133,370
+31,Passaic,4230,Pompton Lakes School District,3413350,POMPTON LAKES BOROUGH,97593,060,Lenox School,04934,56,0,0,0,56
+31,Passaic,4230,Pompton Lakes School District,3413350,POMPTON LAKES BOROUGH,97593,070,Lincoln School,04936,53,0,2,0,55
+31,Passaic,4230,Pompton Lakes School District,3413350,POMPTON LAKES BOROUGH,97593,050,Pompton Lakes High School,04930,0,0,0,0,0
+31,Passaic,4270,Prospect Park Public School District,3413470,PROSPECT PARK BOROUGH,168059,300,Prospect Park Middle School,06159,0,0,79,64,143
+31,Passaic,4270,Prospect Park Public School District,3413470,PROSPECT PARK BOROUGH,168059,010,Prospect Park School No. 1,04938,81,73,0,0,154
+31,Passaic,4400,Ringwood School District,3413860,RINGWOOD BOROUGH,78423,050,Eleanor G. Hewitt,04942,103,1,0,1,105
+31,Passaic,4400,Ringwood School District,3413860,RINGWOOD BOROUGH,78423,053,Martin J. Ryerson School,04944,0,119,111,115,345
+31,Passaic,4400,Ringwood School District,3413860,RINGWOOD BOROUGH,78423,055,Peter Cooper School,04946,0,0,0,0,0
+31,Passaic,4400,Ringwood School District,3413860,RINGWOOD BOROUGH,78423,060,Robert Erskine School,04948,0,0,0,0,0
+31,Passaic,5200,Totowa Public School District,3416260,TOTOWA BOROUGH,54025,050,Memorial School,04952,0,0,0,0,0
+31,Passaic,5200,Totowa Public School District,3416260,TOTOWA BOROUGH,54025,060,Washington Park School,04954,86,90,103,106,385
+31,Passaic,5440,Wanaque School District,3416950,WANAQUE BOROUGH,71452,050,Haskell Elementary School,04958,46,39,33,42,160
+31,Passaic,5440,Wanaque School District,3416950,WANAQUE BOROUGH,71452,070,Wanaque Elementary School,04960,40,56,51,59,206
+31,Passaic,5650,West Milford Township Public School District,3417520,WEST MILFORD TOWNSHIP,287551,042,Apshawa Elementary School,04998,36,0,0,0,36
+31,Passaic,5650,West Milford Township Public School District,3417520,WEST MILFORD TOWNSHIP,287551,055,Macopin Middle School,05002,0,237,209,229,675
+31,Passaic,5650,West Milford Township Public School District,3417520,WEST MILFORD TOWNSHIP,287551,060,Maple Road Elementary School,05004,46,0,0,0,46
+31,Passaic,5650,West Milford Township Public School District,3417520,WEST MILFORD TOWNSHIP,287551,070,Marshall Hill Elementary School,05006,35,0,0,0,35
+31,Passaic,5650,West Milford Township Public School District,3417520,WEST MILFORD TOWNSHIP,287551,080,Paradise Knoll Elementary School,05008,20,0,0,0,20
+31,Passaic,5650,West Milford Township Public School District,3417520,WEST MILFORD TOWNSHIP,287551,090,Upper Greenwood Lake Elementary School,05010,56,0,0,0,56
+31,Passaic,5650,West Milford Township Public School District,3417520,WEST MILFORD TOWNSHIP,287551,040,West Milford High School,04998,0,0,0,0,0
+31,Passaic,5690,Woodland Park School District,3417640,WEST PATERSON BOROUGH,118506,060,Beatrice Gilmore School,05018,122,0,0,0,122
+31,Passaic,5690,Woodland Park School District,3417640,WEST PATERSON BOROUGH,118506,065,Charles Olbon School,05020,0,0,0,0,0
+31,Passaic,5690,Woodland Park School District,3417640,WEST PATERSON BOROUGH,118506,070,Memorial Middle School,05022,2,132,115,127,376
+31,Passaic,5690,Woodland Park School District,3417640,WEST PATERSON BOROUGH,118506,300,School One,03517,0,0,0,0,0
+33,Salem,0060,Alloway Twp School District,3400810,ALLOWAY TOWNSHIP,42697,020,Alloway Township School,05028,25,23,35,41,124
+33,Salem,2950,Mannington Township School District,3409480,MANNINGTON TOWNSHIP,30498,050,Mannington Township Elementary School,05036,12,15,17,13,57
+33,Salem,3860,Oldmans Township School District,3412210,OLDMANS TOWNSHIP,19505,010,Oldmans Township School,05042,33,36,37,37,143
+33,Salem,4070,Penns Grove-Carneys Point Regional School District,3412840,PENNS GROVE-CARNEYS POINT REG,422141,090,Field Street School,05054,0,0,0,0,0
+33,Salem,4070,Penns Grove-Carneys Point Regional School District,3412840,PENNS GROVE-CARNEYS POINT REG,422141,100,Lafayette - Pershing,05056,0,0,0,0,0
+33,Salem,4070,Penns Grove-Carneys Point Regional School District,3412840,PENNS GROVE-CARNEYS POINT REG,422141,080,Paul W Carleton,05052,146,0,0,0,146
+33,Salem,4070,Penns Grove-Carneys Point Regional School District,3412840,PENNS GROVE-CARNEYS POINT REG,422141,050,Penns Grove High School,05048,0,0,0,0,0
+33,Salem,4070,Penns Grove-Carneys Point Regional School District,3412840,PENNS GROVE-CARNEYS POINT REG,422141,105,Penns Grove Middle School,05058,0,164,160,128,452
+33,Salem,4075,Pennsville School District,3409120,PENNSVILLE,109792,060,Central Park Elementary School,05068,0,0,0,0,0
+33,Salem,4075,Pennsville School District,3409120,PENNSVILLE,109792,078,Penn Beach Elementary,05072,113,0,0,0,113
+33,Salem,4075,Pennsville School District,3409120,PENNSVILLE,109792,050,Pennsville Memorial High School,05064,0,0,0,0,0
+33,Salem,4075,Pennsville School District,3409120,PENNSVILLE,109792,055,Pennsville Middle School,05066,0,150,153,157,460
+33,Salem,4075,Pennsville School District,3409120,PENNSVILLE,109792,090,Valley Park Elementary School,05064,0,0,0,0,0
+33,Salem,4150,Pittsgrove Township School District,3413110,PITTSGROVE TOWNSHIP,113278,040,Arthur P. Schalick High School,05080,0,0,0,0,0
+33,Salem,4150,Pittsgrove Township School District,3413110,PITTSGROVE TOWNSHIP,113278,080,Elmer Elementary School,,0,0,0,0,0
+33,Salem,4150,Pittsgrove Township School District,3413110,PITTSGROVE TOWNSHIP,113278,050,Norma Elementary School,05082,0,0,0,0,0
+33,Salem,4150,Pittsgrove Township School District,3413110,PITTSGROVE TOWNSHIP,113278,060,Olivet Elementary School,05084,0,0,0,0,0
+33,Salem,4150,Pittsgrove Township School District,3413110,PITTSGROVE TOWNSHIP,113278,070,Pittsgrove Township Middle School,06056,117,110,125,143,495
+33,Salem,4280,Quinton Township School District,3413500,QUINTON TOWNSHIP,35726,050,Quinton Township School,05086,28,34,18,21,101
+33,Salem,4630,Salem City School District,3414550,SALEM CITY,396328,070,John Fenwick Academy,05092,0,1,1,0,2
+33,Salem,4630,Salem City School District,3414550,SALEM CITY,396328,050,Salem High School,05090,0,0,0,0,0
+33,Salem,4630,Salem City School District,3414550,SALEM CITY,396328,090,Salem Middle School,05094,81,101,69,80,331
+33,Salem,2800,The Lower Alloways Creek School District,3409030,LOWER ALLOWAYS CREEK,34855,050,Lower Alloways Creek Elementary School,05034,14,19,12,21,66
+33,Salem,5320,Upper Pittsgrove Twp School District,3416590,UPPER PITTSGROVE TOWNSHIP,73195,070,Upper Pittsgrove School,05110,30,28,38,26,122
+33,Salem,5910,Woodstown-Pilesgrove Regional School District,3418330,WOODSTOWN-PILESGROVE REG,98465,060,Mary S. Shoemaker School,05116,95,0,0,0,95
+33,Salem,5910,Woodstown-Pilesgrove Regional School District,3418330,WOODSTOWN-PILESGROVE REG,98465,300,William Roper Early Childhood Learning Center,,0,0,0,0,0
+33,Salem,5910,Woodstown-Pilesgrove Regional School District,3418330,WOODSTOWN-PILESGROVE REG,98465,050,Woodstown High School,05114,0,0,0,0,0
+33,Salem,5910,Woodstown-Pilesgrove Regional School District,3418330,WOODSTOWN-PILESGROVE REG,98465,070,Woodstown Middle School,05118,0,114,96,93,303
+35,Somerset,0490,Bound Brook School District,3402100,BOUND BROOK BOROUGH,145518,020,Bound Brook High School,05144,0,0,0,0,0
+35,Somerset,0490,Bound Brook School District,3402100,BOUND BROOK BOROUGH,145518,302,Community Middle School,,0,0,154,137,291
+35,Somerset,0490,Bound Brook School District,3402100,BOUND BROOK BOROUGH,145518,301,Lafayette Elementary School,,0,0,0,0,0
+35,Somerset,0490,Bound Brook School District,3402100,BOUND BROOK BOROUGH,145518,036,Lamonte-Annex Elementary School,00790,0,0,0,0,0
+35,Somerset,0490,Bound Brook School District,3402100,BOUND BROOK BOROUGH,145518,303,Smalley Elementary School,,129,151,0,0,280
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,300,Claremont Elementary School,,87,9,0,0,96
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,055,Conerly Road School,05196,65,0,0,0,65
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,070,Elizabeth Avenue School,05198,86,1,0,0,87
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,050,Franklin High School,05194,0,0,0,0,0
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,160,Franklin Middle School At Hamilton Street Campus,05212,1,201,197,194,593
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,150,Franklin Middle School At Sampson G. Smith Campus,00563,0,272,244,271,787
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,080,Franklin Park School,05200,77,0,0,0,77
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,100,Hillcrest School,05202,66,0,0,0,66
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,115,Macafee Road School,05206,54,0,0,0,54
+35,Somerset,1610,Franklin Township Public School District,3405490,FRANKLIN TOWNSHIP,420871,140,Pine Grove Manor School,05210,61,0,0,0,61
+35,Somerset,3000,Manville School District,3409630,MANVILLE BOROUGH,92365,065,Alexander Batcho Intermediate School,05240,127,115,140,128,510
+35,Somerset,3000,Manville School District,3409630,MANVILLE BOROUGH,92365,050,Manville High School,05238,0,0,0,0,0
+35,Somerset,3000,Manville School District,3409630,MANVILLE BOROUGH,92365,080,Roosevelt School,00175,0,0,0,0,0
+35,Somerset,3000,Manville School District,3409630,MANVILLE BOROUGH,92365,090,Weston Elementary School,05244,0,0,0,0,0
+35,Somerset,3670,North Plainfield School District,3411640,NORTH PLAINFIELD BOROUGH,312821,060,East End School,05260,0,0,0,0,0
+35,Somerset,3670,North Plainfield School District,3411640,NORTH PLAINFIELD BOROUGH,312821,050,North Plainfield High School,05258,0,0,0,0,0
+35,Somerset,3670,North Plainfield School District,3411640,NORTH PLAINFIELD BOROUGH,312821,300,North Plainfield Middle School,,0,0,260,278,538
+35,Somerset,3670,North Plainfield School District,3411640,NORTH PLAINFIELD BOROUGH,312821,080,Somerset School,05262,228,257,0,0,485
+35,Somerset,3670,North Plainfield School District,3411640,NORTH PLAINFIELD BOROUGH,312821,090,Stony Brook School,05264,0,0,0,0,0
+35,Somerset,3670,North Plainfield School District,3411640,NORTH PLAINFIELD BOROUGH,312821,110,West End School,05268,0,0,0,0,0
+35,Somerset,4820,Somerville Public School District,3415090,SOMERVILLE BOROUGH,148133,050,Somerville High School,05284,0,0,0,0,0
+35,Somerset,4820,Somerville Public School District,3415090,SOMERVILLE BOROUGH,148133,055,Somerville Middle School,05288,0,109,120,110,339
+35,Somerset,4820,Somerville Public School District,3415090,SOMERVILLE BOROUGH,148133,090,Van Derveer Elementary School,05296,110,0,0,0,110
+35,Somerset,4850,South Bound Brook Public School District,3415180,SOUTH BOUND BROOK,44440,060,Robert Morris School,00465,50,52,49,43,194
+37,Sussex,1560,Frankford Township Consolidated School District,3405340,FRANKFORD TOWNSHIP,31369,050,Frankford Township School,05336,57,48,54,56,215
+37,Sussex,1570,Franklin Borough School District,3405400,FRANKLIN BOROUGH,56639,060,Franklin Borough School,05342,42,50,60,61,213
+37,Sussex,1930,Hamburg School District,3406480,HAMBURG BOROUGH,20041,060,Hamburg School,05352,23,22,19,21,85
+37,Sussex,2030,Hardyston Township School District,3406780,HARDYSTON TOWNSHIP,39212,050,Hardyston Township Elementary School,05356,0,0,0,0,0
+37,Sussex,2030,Hardyston Township School District,3406780,HARDYSTON TOWNSHIP,39212,030,Hardyston Township Middle School,00729,66,67,55,73,261
+37,Sussex,2165,High Point Regional High School District,3407140,HIGH POINT REGIONAL,49668,030,High Point Regional High School District,05358,0,0,0,0,0
+37,Sussex,3300,Montague Township School District,3410530,MONTAGUE TOWNSHIP,77552,050,Montague Township School,05380,34,31,23,27,115
+37,Sussex,3590,Newton Public School District,3411400,NEWTON TOWN,123734,060,Halsted Middle School,05386,82,62,71,65,280
+37,Sussex,3590,Newton Public School District,3411400,NEWTON TOWN,123734,070,Merriam Avenue School,05388,0,0,0,0,0
+37,Sussex,3590,Newton Public School District,3411400,NEWTON TOWN,123734,050,Newton High School,05384,0,1,0,0,1
+37,Sussex,3840,Ogdensburg Borough School District,3412150,OGDENSBURG BOROUGH,22656,050,Ogdensburg Borough School,05390,32,24,26,23,105
+37,Sussex,4650,Sandyston-Walpack Consolidated School District,3414610,SANDYSTON-WALPACK TOWNSHIP,10456,050,Sandyston Walpack Consolidated School,05392,21,13,0,0,34
+37,Sussex,5100,Sussex-Wantage Regional School District,3415960,SUSSEX-WANTAGE REGIONAL,121992,020,Clifton E. Lawrence,05945,0,0,0,0,0
+37,Sussex,5100,Sussex-Wantage Regional School District,3415960,SUSSEX-WANTAGE REGIONAL,121992,060,Sussex Middle School,05410,0,84,110,97,291
+37,Sussex,5100,Sussex-Wantage Regional School District,3415960,SUSSEX-WANTAGE REGIONAL,121992,070,Wantage Elementary School,05412,123,0,0,0,123
+37,Sussex,5435,Wallkill Valley Regional High School,3416870,WALLKILL VALLEY REGIONAL,35726,060,Wallkill Valley Regional High School,05949,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,170,Abraham Lincoln School No. 14,05508,86,92,87,92,357
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,402,Admiral William F. Halsey Jr. Health & Public Safety Academy,03039,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,405,Alexander Hamilton Preparatory Academy,03043,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,160,Benjamin Franklin School No. 13,05506,41,46,31,37,155
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,305,Chessie Dentley Roberts Academy School No. 30,00825,62,71,73,71,277
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,180,Christopher Columbus School No. 15,05510,60,69,87,90,306
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,355,Donald Stewart Early Childhood Center No 51,06131,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,295,Dr. Albert Einstein Academy School No. 29,00806,65,66,73,71,275
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,310,Dr. Antonia Pantoja School No. 27,02997,85,87,96,85,353
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,360,Dr. Martin Luther King Jr. Early Childhood Center No 52,00567,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,290,Dr. Orlando Edreira Academy School No. 26,00245,61,73,62,61,257
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,025,Elizabeth High School - Frank J Cicarell Academy,05478,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,150,Elmora School No. 12,05504,58,81,56,65,260
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,350,Frances C. Smith Early Childhood Center No 50,00467,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,090,George Washington Academy School No. 1,05492,43,41,34,35,153
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,301,Iprep Academy School No 8,,39,41,45,39,164
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,303,J. Christian Bollwage Finance Academy,,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,302,Jerome Dunn Academy No 9,,113,109,99,87,408
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,401,John E. Dwyer Technology Academy,03071,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,230,John Marshal School No. 20,05520,56,42,41,52,191
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,035,Joseph Battin School No 4,05982,72,71,76,67,286
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,315,Juan Pablo Duarte - Jose Julian Marti School No 28,02983,84,85,102,95,366
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,304,"K. Johnson, D. Vaughan, And M. Jackson Stem Academy",03519,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,300,Mabel G. Holmes School No. 5,00071,57,68,64,64,253
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,190,Madison Monroe School No. 16,05512,57,42,49,58,206
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,260,Nicholas Murray Butler Academy School No. 23,05526,63,65,62,74,264
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,110,Nicholas S. Lacorte-Peterstown School No. 3,05962,89,82,80,79,330
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,210,Robert Morris School No. 18,05516,39,51,53,70,213
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,280,Sonia Sotomayor School No 25,00207,60,60,56,69,245
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,030,Terence C. Reilly School No 7,00013,150,148,147,138,583
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,404,Thomas A. Edison Career And Technical Academy,03045,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,403,Thomas Jefferson Arts Academy,03049,0,0,0,0,0
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,120,Toussaint L'Ouverture-Marquis De Lafayette School No. 6,05498,101,116,90,128,435
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,240,Victor Mravlag School No. 21,05522,65,53,71,63,252
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,250,William F. Halloran School No.22,05524,151,155,161,135,602
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,100,Winfield Scott School No. 2,05494,53,57,59,65,234
+39,Union,1320,Elizabeth Public Schools,3404590,ELIZABETH CITY,6393565,220,Woodrow Wilson School No. 19,05518,44,51,58,54,207
+39,Union,1710,Garwood Boro,3405790,GARWOOD BOROUGH,28755,050,Lincoln,05532,39,40,43,45,167
+39,Union,1710,Garwood Boro,3405790,GARWOOD BOROUGH,28755,300,Washington School,,0,0,0,0,0
+39,Union,2190,Hillside Public School District,3407290,HILLSIDE TOWNSHIP,358132,090,Abram P. Morris Early Childhood Center,05548,0,0,0,0,0
+39,Union,2190,Hillside Public School District,3407290,HILLSIDE TOWNSHIP,358132,060,Deanna G. Taylor Academy,05542,39,38,0,0,77
+39,Union,2190,Hillside Public School District,3407290,HILLSIDE TOWNSHIP,358132,050,Hillside High School,05540,0,0,0,0,0
+39,Union,2190,Hillside Public School District,3407290,HILLSIDE TOWNSHIP,358132,300,Hillside Innovation Academy,06152,0,0,45,52,97
+39,Union,2190,Hillside Public School District,3407290,HILLSIDE TOWNSHIP,358132,080,Hurden Looker Elementary School,05544,71,81,0,0,152
+39,Union,2190,Hillside Public School District,3407290,HILLSIDE TOWNSHIP,358132,110,Ola Edwards Community School,05550,67,77,0,0,144
+39,Union,2190,Hillside Public School District,3407290,HILLSIDE TOWNSHIP,358132,085,Walter O. Krumbiegel Middle School,05546,0,4,174,149,327
+39,Union,2420,Kenilworth School District,3407920,KENILWORTH BOROUGH,64481,010,David Brearley Middle/High School,00209,0,0,121,124,245
+39,Union,2420,Kenilworth School District,3407920,KENILWORTH BOROUGH,64481,050,Warren G. Harding Elementary School,05552,101,96,0,0,197
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,070,Joseph E. Soehl Middle School,05560,0,232,250,228,710
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,050,Linden High School,05556,0,0,0,0,0
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,060,Myles J. Mcmanus Middle School,05558,0,248,232,231,711
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,080,Number 1,05562,61,0,0,0,61
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,170,Number 10,05582,31,0,0,0,31
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,090,Number 2,05564,99,0,0,0,99
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,115,Number 4,05570,59,0,0,0,59
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,120,Number 5,05572,42,0,0,0,42
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,130,Number 6,05572,46,0,0,0,46
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,150,Number 8,05578,41,0,0,0,41
+39,Union,2660,Linden Public School District,3408610,LINDEN CITY,707986,160,Number 9,05580,39,0,0,0,39
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,100,Cedarbrook Elementary School,05612,81,89,48,39,257
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,190,Charles And Anna Booker Elementary School,05630,110,0,0,0,110
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,170,Charles H. Stillman Elementary School,05626,55,0,0,0,55
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,110,Clinton Elementary School,05614,50,0,0,0,50
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,080,Dewitt D. Barlow Elementary School,05610,61,0,0,0,61
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,130,Emerson Community School,05618,75,0,0,0,75
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,140,Evergreen Elementary School,05620,66,0,0,0,66
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,120,Frederic W. Cook Elementary School,05616,33,0,0,0,33
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,060,Hubbard Middle School,05606,0,263,247,227,737
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,150,Jefferson Elementary School,05622,72,0,0,0,72
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,070,Maxson Middle School,05608,0,251,246,224,721
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,051,Pinnacle Academy High School,03005,0,0,0,0,0
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,052,Plainfield Academy  For The Arts & Advanced Studies,03041,0,0,31,49,80
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,050,Plainfield High School,05604,0,0,0,0,0
+39,Union,4160,Plainfield Public School District,3413140,PLAINFIELD CITY,1939229,180,Washington Community School,05628,77,0,0,0,77
+39,Union,4290,Rahway Public School District,3413530,RAHWAY CITY,404315,080,Franklin Elementary School,05640,85,101,0,0,186
+39,Union,4290,Rahway Public School District,3413530,RAHWAY CITY,404315,090,Grover Cleveland Elementary School,05642,51,67,0,0,118
+39,Union,4290,Rahway Public School District,3413530,RAHWAY CITY,404315,110,Madison Elementary School,05644,53,53,0,0,106
+39,Union,4290,Rahway Public School District,3413530,RAHWAY CITY,404315,060,Rahway 7th & 8th Grade Academy,05636,0,0,260,321,581
+39,Union,4290,Rahway Public School District,3413530,RAHWAY CITY,404315,050,Rahway High School,05634,0,0,0,0,0
+39,Union,4290,Rahway Public School District,3413530,RAHWAY CITY,404315,120,Roosevelt Elementary School,05646,83,75,0,0,158
+39,Union,4550,Roselle Park Public School District,3414310,ROSELLE PARK BOROUGH,142904,060,"Ernest J. Finizio, Jr. - Aldene School",05664,45,0,0,0,45
+39,Union,4550,Roselle Park Public School District,3414310,ROSELLE PARK BOROUGH,142904,080,Robert Gordon Elementary School,05668,47,0,0,0,47
+39,Union,4550,Roselle Park Public School District,3414310,ROSELLE PARK BOROUGH,142904,050,Roselle Park High School,05664,0,0,0,0,0
+39,Union,4550,Roselle Park Public School District,3414310,ROSELLE PARK BOROUGH,142904,085,Roselle Park Middle School,05670,0,142,143,153,438
+39,Union,4550,Roselle Park Public School District,3414310,ROSELLE PARK BOROUGH,142904,090,Sherman Elementary School,05672,59,0,0,0,59
+39,Union,4540,Roselle Public School District,3414280,ROSELLE BOROUGH,421742,010,Abraham Clark High School,05650,0,0,0,0,0
+39,Union,4540,Roselle Public School District,3414280,ROSELLE BOROUGH,421742,030,Dr. Charles C. Polk School,05654,0,0,0,0,0
+39,Union,4540,Roselle Public School District,3414280,ROSELLE BOROUGH,421742,060,Grace Wilday Junior High School,05660,0,0,222,260,482
+39,Union,4540,Roselle Public School District,3414280,ROSELLE BOROUGH,421742,020,Harrison Elementary School,05652,0,0,1,0,1
+39,Union,4540,Roselle Public School District,3414280,ROSELLE BOROUGH,421742,300,Kindergarten Success Academy,,0,0,0,0,0
+39,Union,4540,Roselle Public School District,3414280,ROSELLE BOROUGH,421742,040,Leonard V Moore Middle School,05656,223,262,0,0,485
+39,Union,4540,Roselle Public School District,3414280,ROSELLE BOROUGH,421742,050,Washington Elementary School,05658,0,0,0,0,0
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,080,Battle Hill Elementary,05748,0,0,0,0,0
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,060,Burnet Middle School,05744,0,326,305,339,970
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,090,Connecticut Farms Elementary,05752,0,0,0,0,0
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,100,Franklin Elementary,05754,0,0,0,0,0
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,083,Hannah Caldwell Elementary,00247,0,0,0,0,0
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,085,Jefferson Elementary,05750,564,0,0,0,564
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,070,Kawameeh Middle School,05746,0,239,245,245,729
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,130,Livingston Elementary,05758,0,0,0,0,0
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,050,Union High School,05742,0,0,0,0,0
+39,Union,5290,Township Of Union School District,3416500,UNION TOWNSHIP,486223,140,Washington Elementary,05760,0,0,0,0,0
+39,Union,5810,Winfield Township,3418030,WINFIELD TOWNSHIP,13071,060,Winfield Township,05786,15,11,12,15,53
+41,Warren,0070,Alpha Borough School District,3400840,ALPHA BOROUGH,44440,010,Alpha Borough School,05790,16,21,22,30,89
+41,Warren,0280,Belvidere School District,3401440,BELVIDERE TOWN,26230,030,Belvidere Elementary School,05796,17,27,26,43,113
+41,Warren,0280,Belvidere School District,3401440,BELVIDERE TOWN,26230,020,Belvidere High School,05794,0,0,0,0,0
+41,Warren,1870,Hackettstown Public School District,3406300,HACKETTSTOWN TOWN,87137,050,Hackettstown High School,05814,0,0,0,0,0
+41,Warren,1870,Hackettstown Public School District,3406300,HACKETTSTOWN TOWN,87137,060,Hackettstown Middle School,05816,137,130,118,122,507
+41,Warren,1870,Hackettstown Public School District,3406300,HACKETTSTOWN TOWN,87137,070,Hatchery Hill Elementary School,05818,0,0,0,0,0
+41,Warren,1870,Hackettstown Public School District,3406300,HACKETTSTOWN TOWN,87137,090,Willow Grove Elementary School,05820,0,0,0,0,0
+41,Warren,2790,Lopatcong Township School District,3409000,LOPATCONG TOWNSHIP,62738,050,Lopatcong Elementary School,05840,0,0,0,0,0
+41,Warren,2790,Lopatcong Township School District,3409000,LOPATCONG TOWNSHIP,62738,060,Lopatcong Township Middle School,00731,70,75,92,98,335
+41,Warren,2970,Mansfield Township Elementary School District,3409540,MANSFIELD TOWNSHIP,46183,050,Mansfield Township Elementary,05842,92,88,0,0,180
+41,Warren,4100,Phillipsburg School District,3412960,PHILLIPSBURG TOWN,479623,070,Philipsburg Primary School,05856,0,0,0,0,0
+41,Warren,4100,Phillipsburg School District,3412960,PHILLIPSBURG TOWN,479623,150,Phillipsburg Early Childhood Learning Center,02957,0,0,0,0,0
+41,Warren,4100,Phillipsburg School District,3412960,PHILLIPSBURG TOWN,479623,105,Phillipsburg Elementary School,05860,204,0,0,0,204
+41,Warren,4100,Phillipsburg School District,3412960,PHILLIPSBURG TOWN,479623,050,Phillipsburg High School,05852,0,0,0,0,0
+41,Warren,4100,Phillipsburg School District,3412960,PHILLIPSBURG TOWN,479623,110,Phillipsburg Middle School,05862,2,216,201,219,638
+41,Warren,5465,Warren Hills Regional School District,3416970,WARREN HILLS REGIONAL,98465,050,Warren Hills Regional High School,05878,0,0,0,0,0
+41,Warren,5465,Warren Hills Regional School District,3416970,WARREN HILLS REGIONAL,98465,060,Warren Hills Regional Middle School,05880,0,0,232,245,477
+41,Warren,5480,Washington Borough School District,3417010,WASHINGTON BOROUGH,54025,060,Taylor Street Elementary School,05886,0,0,0,0,0
+41,Warren,5480,Washington Borough School District,3417010,WASHINGTON BOROUGH,54025,055,Washington Memorial Elementary School,05884,70,70,0,0,140
