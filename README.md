@@ -107,6 +107,4 @@ schools_assignment_analysis.pdf
 
 ## Notes
 
-One of the biggest challenges was getting the files to match correctly. The Title I data came from a PDF, the enrollment data came from an Excel workbook, and the directory files used different code formats. I handled this by cleaning each source separately, standardizing the join keys, and checking unmatched records before creating the final output files.
-
 This project focuses on the data cleaning, merging, ranking, and visualization steps needed to turn the raw school data into a dashboard-ready dataset.
